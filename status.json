@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project": "DantBook",
-  "dashboard_updated": "2026-11-28",
+  "dashboard_updated": "2026-11-29",
   "overall_progress_percent": 73,
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
@@ -103,13 +103,13 @@
     "Verified 2026-11-28: main HEAD e6408fc; main CI run 46057111304 passed. PRs #90-#96 merged. PR #94 delivered checkpoint 31 offline runtime with 3 fictional scenarios, but owner review/sign-offs remain outstanding and BLK-031-001 stays open. Checkpoints 32-37 have implemented preparation/evidence but remain blocked pending owner acceptance; checkpoint 38 is owner-accepted for the v1.0 documentation handover only; checkpoint 39 remains pending. Nine release blockers remain; eight Dependabot PRs #67-#74 remain open. Overall progress remains 73%; no percentages changed."
   ],
   "latest_verified_snapshot": {
-    "checked_on": "2026-11-28",
-    "main_commit": "82264a760c20497a64e108fcaa5cab8b11b7640b",
-    "main_commit_url": "https://github.com/drpast/dantbook-master/commit/82264a760c20497a64e108fcaa5cab8b11b7640b",
-    "main_commit_message": "fix: close accepted local restore blocker (#101)",
+    "checked_on": "2026-11-29",
+    "main_commit": "6e270081bf3bcce917672f757ff7d5ab8b2b6fd4",
+    "main_commit_url": "https://github.com/drpast/dantbook-master/commit/6e270081bf3bcce917672f757ff7d5ab8b2b6fd4",
+    "main_commit_message": "fix: record owner acceptance and close accepted blockers (#102)",
     "main_ci_status": "failure",
-    "main_workflow_run_id": 46166883577,
-    "main_workflow_run_url": "https://github.com/drpast/dantbook-master/actions/runs/46166883577",
+    "main_workflow_run_id": 46168438948,
+    "main_workflow_run_url": "https://github.com/drpast/dantbook-master/actions/runs/46168438948",
     "open_pull_requests": [
       {
         "number": 73,
@@ -250,7 +250,7 @@
     "repository": "drpast/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "28 November 2026, 10:18 PM IST"
+    "verified_at": "29 November 2026, 04:07 AM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -617,8 +617,8 @@
       "note": "Checkpoint 39/39 remains pending owner acceptance. PR #60/#61 recorded the missing release-readiness evidence. PR #88 (merged 26 Nov) adds a draft launch checklist, consolidated 39-step matrix, readiness contract, read-only verifier and explicit CI report step; publication, rollback rehearsal, support coverage, sign-offs, go/no-go and release records remain false. PR #89 (merged 26 Nov) records PR CI 45909334736, security scan 45909334732, post-merge CI 45909999606 and post-merge security scan 45909999797; readiness:verify covers 4 artifacts and 13 sections with 0 decisions, and the no-go gate correctly fails. Latest main HEAD is 1d26fc3fd123837634ff930d416c3a48119b1d96; exact-HEAD CI run 46042774625 and security scan 46042774602 both passed. GitHub reports 0 releases. Checkpoints 31-37 remain blocked, checkpoint 38 is owner-accepted for the v1.0 handover only, checkpoint 39 remains pending, and overall progress is 73%."
     }
   ],
-  "sync_generated_at": "2026-11-28T16:48:15Z",
-  "last_sync_success": "2026-11-28T16:48:15Z",
+  "sync_generated_at": "2026-11-28T22:37:51Z",
+  "last_sync_success": "2026-11-28T22:37:51Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-27"
