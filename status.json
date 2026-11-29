@@ -251,7 +251,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "29 November 2026, 05:19 PM IST"
+    "verified_at": "29 November 2026, 05:42 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -620,8 +620,8 @@
       "note": "Checkpoint 39/39 remains pending. Owner-directed scope closure completed checkpoints 31-38 for the v1.0 local-demo handover; checkpoint 39 still requires published checklist, support coverage and a dated go/no-go decision. Blocker register: 0 open, 7 verified and 5 waived; waivers are not verification or approval. No release, tag, deployment, tested rollback or go/no-go decision exists. Overall is 97%."
     }
   ],
-  "sync_generated_at": "2026-11-29T11:49:42Z",
-  "last_sync_success": "2026-11-29T11:49:42Z",
+  "sync_generated_at": "2026-11-29T12:12:30Z",
+  "last_sync_success": "2026-11-29T12:12:30Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
