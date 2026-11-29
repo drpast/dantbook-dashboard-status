@@ -6,7 +6,7 @@
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
   "current_master": "v1.0 local-demo handover (live main 86d72c943e72a0f291fdc137027a2fe219f25429; baseline archive v0.1.2)",
-  "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Owner-directed scope closure completed checkpoints 31-38 for the v1.0 local-demo handover; checkpoint 39 still requires published checklist, support coverage and a dated go/no-go decision. Blocker register: 0 open, 7 verified and 5 waived; waivers are not verification or approval. No release, tag, deployment, tested rollback or go/no-go decision exists. Overall is 97%.",
+  "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Owner-directed scope closure completed checkpoints 31-38 for the v1.0 local-demo handover; checkpoint 39 still requires published checklist, support coverage and a dated go/no-go decision. Blocker register: 0 open, 7 verified and 5 waived; waivers are not verification or approval. No release, tag, deployment, tested rollback or go/no-go decision exists. Overall is 97%. | Open PRs: #109 CI in_progress; #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
   "modules": [
     {
       "name": "Engineering foundation",
@@ -112,6 +112,21 @@
     "main_workflow_run_id": 46251255413,
     "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46251255413",
     "open_pull_requests": [
+      {
+        "number": 109,
+        "title": "docs: record owner-directed local-demo scope acceptance for checkpoints 31-37",
+        "state": "open",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/109",
+        "head_branch": "docs/owner-scope-checkpoints-31-37-2026-11-29",
+        "head_sha": "f8ac6d7df590138cde1f466e0743be40d127a9dd",
+        "updated_at": "2026-11-29T10:48:46Z",
+        "ci": {
+          "status": "in_progress",
+          "run_id": 46254131196,
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46254131196",
+          "workflow_name": "CI"
+        }
+      },
       {
         "number": 107,
         "title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
@@ -233,13 +248,13 @@
         }
       }
     ],
-    "open_pull_request": 107,
-    "pull_request_title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
+    "open_pull_request": 109,
+    "pull_request_title": "docs: record owner-directed local-demo scope acceptance for checkpoints 31-37",
     "pull_request_state": "open",
-    "ci_status": "failure",
-    "workflow_run_id": 46249195896,
-    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249195896",
-    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/107",
+    "ci_status": "in_progress",
+    "workflow_run_id": 46254131196,
+    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46254131196",
+    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/109",
     "blocker": "CI failing for PR #107, PR #106, PR #105, PR #73; inspect linked run(s)."
   },
   "dashboard_connection": {
@@ -251,7 +266,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "29 November 2026, 03:50 PM IST"
+    "verified_at": "29 November 2026, 04:18 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -620,8 +635,8 @@
       "note": "Checkpoint 39/39 remains pending. Owner-directed scope closure completed checkpoints 31-38 for the v1.0 local-demo handover; checkpoint 39 still requires published checklist, support coverage and a dated go/no-go decision. Blocker register: 0 open, 7 verified and 5 waived; waivers are not verification or approval. No release, tag, deployment, tested rollback or go/no-go decision exists. Overall is 97%."
     }
   ],
-  "sync_generated_at": "2026-11-29T10:20:58Z",
-  "last_sync_success": "2026-11-29T10:20:58Z",
+  "sync_generated_at": "2026-11-29T10:48:55Z",
+  "last_sync_success": "2026-11-29T10:48:55Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
