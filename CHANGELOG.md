@@ -1,6 +1,7 @@
 
  
 ## 2026-11-29 — Owner-directed local-demo scope closure
+- Refreshed the published master head to `e225b5494f589f6287fecc604f956c024d4b9702` (PR #109), with exact-head CI 46254555801, security scan 46254555850 and dashboard notification 46255043235 passing. No application code, runtime rate-limit defaults or blocker evidence changed.
 - Checkpoints 31-37 are now `completed` by explicit owner-directed v1.0 local-demo scope acceptance. Waived and gap evidence remains documented; no verified production fix, independent sign-off, release approval or go/no-go decision is claimed.
 - Overall progress was recalculated from the manifest as 38/39 completed checkpoints = 97%. Module and milestone percentages now use completed-checkpoint group ratios; the integration/release milestone is 10/11 = 91%. Checkpoint 39 remains `pending`.
 - Auto-sync now preserves reviewed scope-acceptance notes for merged-PR checkpoints instead of replacing them with a bare merged-PR label. Validation requires the 31-37 completion basis and the recalculated overall percentage.

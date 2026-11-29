@@ -5,7 +5,7 @@
   "overall_progress_percent": 97,
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
-  "current_master": "v1.0 local-demo handover (live main 86d72c943e72a0f291fdc137027a2fe219f25429; baseline archive v0.1.2)",
+  "current_master": "v1.0 local-demo handover (live main e225b5494f589f6287fecc604f956c024d4b9702; baseline archive v0.1.2)",
   "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Owner-directed scope closure completed checkpoints 31-38 for the v1.0 local-demo handover; checkpoint 39 still requires published checklist, support coverage and a dated go/no-go decision. Blocker register: 0 open, 7 verified and 5 waived; waivers are not verification or approval. No release, tag, deployment, tested rollback or go/no-go decision exists. Overall is 97%. | Open PRs: #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
   "modules": [
     {
