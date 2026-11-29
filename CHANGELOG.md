@@ -1,5 +1,11 @@
 
  
+## 2026-11-29 — Restore reviewed dashboard state after draft-evidence PR
+- Restored the public feed to the evidence-reviewed 39/39 checkpoints = 100% state; no active checkpoint, empty queue, no finalAcceptance field, and active sumayanadental references only.
+- Refreshed the verified master head to `919389971413d1c7b84551ca50657c70595a0adf` (PR #111). Exact-head CI 46264037010 and security scan 46264037008 passed on `5dfa4cb`; post-merge security 46264673802 and notification 46264673812 passed on the merged SHA.
+- Hardened `scripts/sync_dantbook_github.py` so live PR polling cannot demote a reviewed terminal checkpoint, and tightened `validate-dashboard.yml` to reject any live terminal status that differs from the manifest. This prevents aged-out historical PRs from regressing the published 100% state.
+- PR #111 added two blank procedural templates only; no rehearsal, owner test, support acknowledgement, published checklist, dated go/no-go, independent sign-off, release, tag, deployment or production-readiness claim is created. Checkpoint 39 remains finalAcceptance: false and ownerAccepted: false.
+
 ## 2026-11-29 — Owner-directed scope exclusion for checkpoint 39
 - Checkpoint `release-ready` is now `completed` only by owner-directed v1.0 local-demo scope exclusion. Publication, rollback rehearsal, support coverage and a dated go/no-go decision remain outside local-demo scope; waivers are not verification or approval.
 - Overall progress was recalculated from the manifest as 39/39 completed checkpoints = 100%. Module percentages remain 100%; the integration/release milestone is 11/11 = 100% as a group checkpoint-count ratio only.
