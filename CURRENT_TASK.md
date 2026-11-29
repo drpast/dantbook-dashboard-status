@@ -1,6 +1,6 @@
 # DantBook — Current Shared Task
 
-**Last checked:** 29 November 2026, 06:24 PM IST  
+**Last checked:** 29 November 2026, 06:31 PM IST  
 **Baseline archive:** `v0.1.2 Medical History UI` (preserved in ChatGPT Library)  
 **Current source:** `sumayanadental/dantbook-master`, branch `main`<br>
 **Latest main commit:** [8f733ff](https://github.com/sumayanadental/dantbook-master/commit/8f733ffef231c6b571e2e6274a21b2ff18235e5a) — docs: close checkpoint 39 as local-demo scope exclusion (#110)<br>
@@ -41,10 +41,10 @@ This dashboard change records the owner-directed scope exclusion for checkpoint 
 <!-- AUTO-SYNC START -->
 ## Automatically verified GitHub snapshot
 
-**Checked:** 29 November 2026, 06:24 PM IST
+**Checked:** 29 November 2026, 06:31 PM IST
 
 - Open PRs: [#107 — build(deps): bump @nestjs/core from 11.2.11 to 12.6.2](https://github.com/sumayanadental/dantbook-master/pull/107) (open; CI **failure**); [#106 — build(deps): bump @nestjs/common from 11.2.11 to 12.6.2](https://github.com/sumayanadental/dantbook-master/pull/106) (open; CI **failure**); [#105 — build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2](https://github.com/sumayanadental/dantbook-master/pull/105) (open; CI **failure**); [#73 — build(deps-dev): bump prisma from 6.19.3 to 7.10.1](https://github.com/sumayanadental/dantbook-master/pull/73) (open; CI **failure**); [#74 — build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15](https://github.com/sumayanadental/dantbook-master/pull/74) (open; CI **success**); [#70 — build(deps): bump dotenv from 16.6.1 to 18.0.10](https://github.com/sumayanadental/dantbook-master/pull/70) (open; CI **success**); [#68 — build(deps): bump actions/checkout from 4 to 7](https://github.com/sumayanadental/dantbook-master/pull/68) (open; CI **success**); [#67 — build(deps): bump actions/setup-node from 4 to 7](https://github.com/sumayanadental/dantbook-master/pull/67) (open; CI **success**)
-- Main CI: **in_progress** ([run](https://github.com/sumayanadental/dantbook-master/actions/runs/46264673821))
+- Main CI: **success** ([run](https://github.com/sumayanadental/dantbook-master/actions/runs/46264673821))
 - Main commit: [9193899](https://github.com/sumayanadental/dantbook-master/commit/919389971413d1c7b84551ca50657c70595a0adf) — docs: add blank evidence templates for future decisions (#111)
 - Progress manifest reviewed: **2026-11-29**; overall **100%**.
 - PR work is not treated as merged or complete; progress is changed only from evidence-reviewed manifest.
