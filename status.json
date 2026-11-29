@@ -6,7 +6,7 @@
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
   "current_master": "v1.0 local-demo handover (live main 919389971413d1c7b84551ca50657c70595a0adf; baseline archive v0.1.2)",
-  "current_focus": "All tracked steps completed | Open PRs: #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
+  "current_focus": "All tracked steps completed | Open PRs: #112 CI in_progress; #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
   "modules": [
     {
       "name": "Engineering foundation",
@@ -112,6 +112,21 @@
     "main_workflow_run_id": 46264673821,
     "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46264673821",
     "open_pull_requests": [
+      {
+        "number": 112,
+        "title": "docs: record owner go decision for 2026-11-29",
+        "state": "open",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/112",
+        "head_branch": "docs/record-owner-go-decision-2026-11-29",
+        "head_sha": "f59fd99ba7da58a2f3dc38a9a761582099104403",
+        "updated_at": "2026-11-29T13:22:13Z",
+        "ci": {
+          "status": "in_progress",
+          "run_id": 46267079852,
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46267079852",
+          "workflow_name": "CI"
+        }
+      },
       {
         "number": 107,
         "title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
@@ -233,13 +248,13 @@
         }
       }
     ],
-    "open_pull_request": 107,
-    "pull_request_title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
+    "open_pull_request": 112,
+    "pull_request_title": "docs: record owner go decision for 2026-11-29",
     "pull_request_state": "open",
-    "ci_status": "failure",
-    "workflow_run_id": 46249195896,
-    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249195896",
-    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/107",
+    "ci_status": "in_progress",
+    "workflow_run_id": 46267079852,
+    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46267079852",
+    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/112",
     "blocker": "CI failing for PR #107, PR #106, PR #105, PR #73; inspect linked run(s)."
   },
   "dashboard_connection": {
@@ -251,7 +266,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "29 November 2026, 06:49 PM IST"
+    "verified_at": "29 November 2026, 06:52 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -618,8 +633,8 @@
       "note": "Checkpoint 39/39 completed by owner-directed v1.0 local-demo scope exclusion on 2026-11-29. Publication, rollback rehearsal, support coverage and a dated go/no-go decision remain outside v1.0 local-demo scope; waivers are scope exclusions, not verification or approval. Blocker register: 0 open, 7 verified and 5 waived. Overall is 100%, but final acceptance remains false: no release, tag, deployment, launch approval, go/no-go decision or production-readiness claim exists."
     }
   ],
-  "sync_generated_at": "2026-11-29T13:19:19Z",
-  "last_sync_success": "2026-11-29T13:19:19Z",
+  "sync_generated_at": "2026-11-29T13:22:19Z",
+  "last_sync_success": "2026-11-29T13:22:19Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
