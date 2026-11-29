@@ -14,7 +14,7 @@ GitHub confirms main `86d72c9`. PRs **#103–#104** established the self-contain
 
 - **#103:** declares DantBook complete as a self-contained local demo and fixes the local account creation script; no real reviewers, external people or deployment infrastructure are required.
 - **#104:** converts the five remaining release-blocking items into explicit owner scope waivers. The blocker register now reports **0 open items, 7 verified fixes and 5 waived items**. The waivers are not verification, evidence, release approval or a go/no-go decision.
-- **#108:** updates active repository, workflow, evidence and verifier references from `drpast` to `sumayanadental`; historical evidence entries remain unchanged.
+- **#108:** updates active repository, workflow, evidence and verifier references from the former owner to `sumayanadental`; historical evidence entries remain unchanged.
 
 Checkpoints **31–37 are completed by owner-directed v1.0 local-demo scope acceptance on 29 November 2026**, checkpoint **38 remains completed** for documentation handover only, and checkpoint **39 remains pending**. This is scope closure, not verified production readiness, independent sign-off, release approval or a go/no-go decision. Waived and gap evidence remains documented and is not verification.
 
