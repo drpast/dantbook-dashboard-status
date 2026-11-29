@@ -6,7 +6,7 @@
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
   "current_master": "v0.1.2 Medical History UI (verified baseline; GitHub implementation activity tracked separately)",
-  "current_focus": "All tracked steps completed | Open PRs: #73 CI failure; #74 CI success; #72 CI failure; #71 CI failure; #70 CI success; #69 CI failure; #68 CI success; #67 CI success; main CI failure",
+  "current_focus": "Checkpoint 39/39 pending | 5 open release blockers | Main CI and committed-secret scan failing | 8 open dependency PRs (4 CI failures) | Dashboard notification workflow failing",
   "modules": [
     {
       "name": "Engineering foundation",
@@ -100,7 +100,8 @@
     "Verified 2026-11-27 09:42 AM IST: main HEAD 94ba9330c751a827f55b7a1eb7b5dfe1d0b188cf; exact-HEAD CI run 45911264253 and security scan 45911264323 passed. PR #88 and #89 are merged; checkpoint 39 remains pending owner acceptance because publication, rollback rehearsal, support coverage, sign-offs, go/no-go and release records remain false. Readiness verifier reports 4 artifacts, 13 sections and 0 decisions; no-go gate correctly fails. Eight open dependency PRs #67-#74: CI fails on #73/#72/#71/#69 and passes on #74/#70/#68/#67. No releases; overall progress remains 72%. Milestone/module percentage mismatch remains unresolved and unchanged.",
     "Verified CI failure causes on open dependency PRs: #73 Prisma 7 P1012 rejects schema datasource url/directUrl and requires prisma.config.ts plus adapter/Accelerate configuration; #72/#71/#69 fail npm ERESOLVE due mixed NestJS 11/12 peer dependency requirements. Main HEAD 94ba933 CI and security scan both pass; these failures are confined to unmerged dependency PR branches.",
     "Verified 2026-11-27: master PR #93 merged as 1d26fc3fd123837634ff930d416c3a48119b1d96; PR CI 46041739711 and security scan 46041739663 passed on head e3154a79d34c1812520ebc27b97d59935c5961e2, and post-merge main CI 46042774625 and security scan 46042774602 passed on the exact merged SHA. Checkpoint 38 is owner-accepted for handover only; checkpoints 31-37 remain blocked and checkpoint 39 remains pending. Overall progress is 73%. No release, tag, deployment, go/no-go decision or production readiness claim.",
-    "Verified 2026-11-28: main HEAD e6408fc; main CI run 46057111304 passed. PRs #90-#96 merged. PR #94 delivered checkpoint 31 offline runtime with 3 fictional scenarios, but owner review/sign-offs remain outstanding and BLK-031-001 stays open. Checkpoints 32-37 have implemented preparation/evidence but remain blocked pending owner acceptance; checkpoint 38 is owner-accepted for the v1.0 documentation handover only; checkpoint 39 remains pending. Nine release blockers remain; eight Dependabot PRs #67-#74 remain open. Overall progress remains 73%; no percentages changed."
+    "Verified 2026-11-28: main HEAD e6408fc; main CI run 46057111304 passed. PRs #90-#96 merged. PR #94 delivered checkpoint 31 offline runtime with 3 fictional scenarios, but owner review/sign-offs remain outstanding and BLK-031-001 stays open. Checkpoints 32-37 have implemented preparation/evidence but remain blocked pending owner acceptance; checkpoint 38 is owner-accepted for the v1.0 documentation handover only; checkpoint 39 remains pending. Nine release blockers remain; eight Dependabot PRs #67-#74 remain open. Overall progress remains 73%; no percentages changed.",
+    "2026-11-29 verified reconciliation: PRs #97-#102 merged; blocker register now has 5 open and 7 verified fixes. Checkpoints 31-37 remain blocked, 38 completed for documentation handover only, 39 pending. Overall remains 73%. Main CI and committed-secret scan failed; dashboard notification workflow failed; root causes could not be verified because job logs were unavailable. Releases and tags are both zero."
   ],
   "latest_verified_snapshot": {
     "checked_on": "2026-11-29",
@@ -239,7 +240,17 @@
     "workflow_run_id": 45875977629,
     "workflow_run_url": "https://github.com/drpast/dantbook-master/actions/runs/45875977629",
     "pr_url": "https://github.com/drpast/dantbook-master/pull/73",
-    "blocker": "CI failing for PR #73, PR #72, PR #71, PR #69; inspect linked run(s)."
+    "blocker": "CI failing for PR #73, PR #72, PR #71, PR #69; inspect linked run(s).",
+    "main_security_status": "failure",
+    "main_security_workflow_run_id": 46168438969,
+    "main_security_workflow_run_url": "https://github.com/drpast/dantbook-master/actions/runs/46168438969",
+    "dashboard_notification_status": "failure",
+    "dashboard_notification_workflow_run_id": 46168449979,
+    "dashboard_notification_workflow_run_url": "https://github.com/drpast/dantbook-master/actions/runs/46168449979",
+    "open_release_blockers": 5,
+    "verified_fixes": 7,
+    "published_releases": 0,
+    "published_tags": 0
   },
   "dashboard_connection": {
     "source": "GitHub raw status.json",
@@ -285,7 +296,7 @@
       "title": "Patient workflow browser acceptance tests",
       "status": "completed",
       "group": "Engineering Foundation",
-      "note": "PR #3 merged",
+      "note": "PR #3 merged; latest PR-head CI passed (run 44929846484).",
       "pr": 3,
       "ci": "success"
     },
@@ -294,7 +305,7 @@
       "title": "Medical History alert and correction browser tests",
       "status": "completed",
       "group": "Medical History",
-      "note": "PR #4 merged",
+      "note": "PR #4 merged; CI passed (run 44932842340).",
       "pr": 4,
       "ci": "success"
     },
@@ -310,7 +321,7 @@
       "title": "Medical History data model and migration acceptance",
       "status": "completed",
       "group": "Medical History",
-      "note": "PR #15 merged",
+      "note": "PR #15 merged; CI success (run 45079372471).",
       "pr": 15,
       "ci": "success"
     },
@@ -319,7 +330,7 @@
       "title": "Medical History API endpoints and validation",
       "status": "completed",
       "group": "Medical History",
-      "note": "PR #4 merged",
+      "note": "PR #4 merged (API/browser acceptance, run 44932842340; final head run 44933570034); PR #15 DB acceptance run 45079372471; PR #16 records evidence with CI 45166134533.",
       "pr": 4,
       "ci": "success"
     },
@@ -328,7 +339,7 @@
       "title": "Medical History forms and patient-record UI",
       "status": "completed",
       "group": "Medical History",
-      "note": "PR #4 merged",
+      "note": "PR #4 merged (browser e2e spec for form, alert, correction reason, revision history; final head run 44933570034, browser acceptance 44932842340); PR #16 records API evidence; PR #17 records UI evidence with CI 45190549018.",
       "pr": 4,
       "ci": "success"
     },
@@ -337,7 +348,7 @@
       "title": "Allergy, medication and condition alerts",
       "status": "completed",
       "group": "Medical History",
-      "note": "PR #8 merged",
+      "note": "PR #2 patient API acceptance (CI 44927048038); PR #8 prescriptions/allergy safety and browser acceptance (CI 44944050424); PR #19 records checkpoint 10 evidence with CI 45215325156. Shared read-only allergy alerts verified in CI.",
       "pr": 8,
       "ci": "success"
     },
@@ -346,7 +357,7 @@
       "title": "History corrections, audit trail and safety checks",
       "status": "completed",
       "group": "Medical History",
-      "note": "PR #15 merged",
+      "note": "PR #4 correction/revision API and browser acceptance (CI 44933570034); PR #15 append-only, audit and safety acceptance (CI 45079372471); PR #8 append-only prescription events (CI 44944050424); PR #20 records checkpoint 11 evidence (CI 45218954192).",
       "pr": 15,
       "ci": "success"
     },
@@ -355,7 +366,7 @@
       "title": "Integrate Medical History into patient workflow",
       "status": "completed",
       "group": "Medical History",
-      "note": "PR #21 merged",
+      "note": "PR #21 adds a round-trip Playwright test for patient-record ? Medical History ? patient-record with preserved organization/branch/patient context (CI 45222494140); PR #4/#15/#20 cover the underlying API, correction, audit and alert acceptance.",
       "pr": 21,
       "ci": "success"
     },
@@ -364,7 +375,7 @@
       "title": "Medical History module acceptance and regression tests",
       "status": "completed",
       "group": "Medical History",
-      "note": "PR #22 merged",
+      "note": "PR #22 adds a CI gate for the live Medical History DB acceptance and an alert-first ordering regression assertion (CI 45227772687); PR #4/#15/#21 cover API, DB, browser, and integration acceptance.",
       "pr": 22,
       "ci": "success"
     },
@@ -373,7 +384,7 @@
       "title": "Finance data model and billing rules",
       "status": "completed",
       "group": "Finance",
-      "note": "PR #23 merged",
+      "note": "PR #23 verifies the live finance journal invariant: four balanced postings with correct account pairs, branch-local isolation, deferred rejection of unbalanced lines, and zero-row restricted-role mutations (CI 45234346647).",
       "pr": 23,
       "ci": "success"
     },
@@ -382,7 +393,7 @@
       "title": "Treatment billing and invoice workflow UI",
       "status": "completed",
       "group": "Finance",
-      "note": "PR #9 merged",
+      "note": "PR #9 delivered the patient-linked invoice workflow UI with browser and authenticated API acceptance (CI 44945132212); checkpoint 14 PR #23 verifies the underlying journal postings (CI 45234346647).",
       "pr": 9,
       "ci": "success"
     },
@@ -393,7 +404,7 @@
       "group": "Finance",
       "pr": 26,
       "ci": "success",
-      "note": "PR #26 merged"
+      "note": "PR #26 adds live concurrent payment/balance assertions; existing authenticated API and browser acceptance cover payment recording, reasoned reversal/void and balanced journal postings (CI 45245153183)."
     },
     {
       "id": "finance-reports",
@@ -402,7 +413,7 @@
       "group": "Finance",
       "pr": 27,
       "ci": "success",
-      "note": "PR #27 merged"
+      "note": "PR #27 adds a branch-scoped aggregate finance summary with live assertions for issued/voided invoices, active collections, reversals, outstanding balances, role denial, patient-ID privacy and branch isolation (CI 45256819620; post-merge main CI 45259455866)."
     },
     {
       "id": "finance-tests",
@@ -411,7 +422,7 @@
       "group": "Finance",
       "pr": 28,
       "ci": "success",
-      "note": "PR #28 merged"
+      "note": "PR #28 adds a live READ_ONLY/staff finance permission matrix and exact four-decimal multi-line calculation assertions (PR CI 45262490595; post-merge main CI 45264858637; merge commit 7af9b26beb1ddc547009d67358683a5149e0020e)."
     },
     {
       "id": "lab-model",
@@ -420,7 +431,7 @@
       "group": "Dental Laboratory",
       "pr": 29,
       "ci": "success",
-      "note": "PR #29 merged"
+      "note": "PR #29 records the already-merged PR #11 Dental Laboratory case model, migration, forced RLS, append-only triggers and live acceptance coverage (PR CI 45271873096; post-merge main CI 45273679491; merge commit 5bf98c2ff87b832a62b5e3a0ef6562ca6d415e8d)."
     },
     {
       "id": "lab-submission",
@@ -429,7 +440,7 @@
       "group": "Dental Laboratory",
       "pr": 31,
       "ci": "success",
-      "note": "PR #31 merged"
+      "note": "PR #31 adds a branch-local dental laboratory web workflow linked from the patient record, a validated same-origin proxy, fictional draft creation and DRAFT to SUBMITTED submission, and fixture Playwright coverage (PR CI 45278584250; post-merge main CI 45279997678; merge commit 09b7b62b5c82672c5b4969da3be009849b6c56ec)."
     },
     {
       "id": "lab-status",
@@ -438,7 +449,7 @@
       "group": "Dental Laboratory",
       "pr": 32,
       "ci": "success",
-      "note": "PR #32 merged"
+      "note": "PR #32 adds live expected-delivery and ordered append-only status-history assertions plus fixture browser coverage for tracking display (PR CI 45350569286; post-merge main CI 45351807669; merge commit f16e8ef443e84d0e13cb0c8e48240c234d4375e8)."
     },
     {
       "id": "lab-expenses",
@@ -447,7 +458,7 @@
       "group": "Dental Laboratory",
       "pr": 33,
       "ci": "success",
-      "note": "PR #33 merged"
+      "note": "PR #33 adds a one-time laboratory expense form and validated proxy action, linked case display, live acceptance assertions and fixture browser coverage (PR CI 45363723030; post-merge main CI 45366073699; merge commit 497331c80de4bd76c361e816243a502e63f7dc2f)."
     },
     {
       "id": "lab-tests",
@@ -456,7 +467,7 @@
       "group": "Dental Laboratory",
       "pr": 34,
       "ci": "success",
-      "note": "PR #34 merged"
+      "note": "PR #34 records merged Dental Laboratory workflow evidence across API, browser and CI (PR CI 45415885660; post-merge main CI 45417172137; merge commit 574091c918904d355b7a4bcf64861b028f082e3f)."
     },
     {
       "id": "recall-rules",
@@ -465,7 +476,7 @@
       "group": "Recall & Follow-up",
       "pr": 35,
       "ci": "success",
-      "note": "PR #35 merged"
+      "note": "PR #35 adds fixed review/scaling/treatment follow-up rules, branch-scoped due evaluation, idempotent notification queueing, a same-origin proxy and recall workspace, plus live/browser acceptance (PR CI 45436011526; post-merge main CI 45438973015; merge commit bf8247c7546352d0013db42bafa6b49f68b6fff3)."
     },
     {
       "id": "recall-queue",
@@ -474,7 +485,7 @@
       "group": "Recall & Follow-up",
       "pr": 36,
       "ci": "success",
-      "note": "PR #36 merged"
+      "note": "PR #36 adds an all-rules recall due list, linked patient-record workflow, live acceptance and fixture browser coverage (PR CI 45447553269; post-merge main CI 45448474642; merge commit ae6839c701661688f9dec45c407b1a65d56a55f6)."
     },
     {
       "id": "recall-templates",
@@ -483,7 +494,7 @@
       "group": "Recall & Follow-up",
       "pr": 37,
       "ci": "success",
-      "note": "PR #37 merged"
+      "note": "PR #37 adds fixed recall message templates, queue-only delivery options, a template preview and delivery selector, payload metadata, and live/browser acceptance (PR CI 45452900382; post-merge main CI 45453995019; merge commit f158276b215421efb61a6c6c156a1ef67c80fa0b)."
     },
     {
       "id": "recall-automation",
@@ -492,7 +503,7 @@
       "group": "Recall & Follow-up",
       "pr": 38,
       "ci": "success",
-      "note": "PR #38 merged"
+      "note": "PR #38 merged on 24 Nov 2026. Verify workspace CI 45468296638 passed; post-merge main CI 45470198858 passed. Automated queue/retry/opt-out remains queue-only; no external provider dispatch or background scheduler."
     },
     {
       "id": "recall-tests",
@@ -501,7 +512,7 @@
       "group": "Recall & Follow-up",
       "pr": 39,
       "ci": "success",
-      "note": "PR #39 merged"
+      "note": "PR #39 adds deterministic scheduling fixtures for the 180-day boundary, too-recent/non-matching/superseded visits, exact 180/90-day due dates, descending overdue ordering, branch isolation and browser display of calculated due windows (draft PR CI 45589292148; post-merge main CI 45633000700; merge commit 509eed4c8e57fa9e53a09d9c56fc2147ec3a1fd2)."
     },
     {
       "id": "integration-patient",
@@ -510,7 +521,7 @@
       "group": "Integration & Testing",
       "pr": 40,
       "ci": "success",
-      "note": "PR #40 merged"
+      "note": "PR #40 adds a role-gated patient-card booking handoff, branch-scoped patient resolution, future-slot preselection, live HTTP registration-to-booking acceptance and fixture browser coverage with read-only denial (draft PR CI 45650514543; post-merge main CI 45651429692; merge commit 7e9fe32c9e6c1aefa2c6ea3f8ae566a5fccfb11f)."
     },
     {
       "id": "integration-roles",
@@ -519,14 +530,14 @@
       "group": "Integration & Testing",
       "pr": 42,
       "ci": "success",
-      "note": "PR #42 merged"
+      "note": "PR #42 adds live ADMIN and foreign-organization acceptance fixtures, patient role-matrix assertions, cross-organization and header/path denial, and fixture browser checks for STAFF and BILLING controls (PR CI 45661690949; post-merge main CI 45662918098; merge commit 7f8e56d695835406c447a8b928f1db7a873e520f; 21 Playwright tests)."
     },
     {
       "id": "integration-offline",
       "title": "Offline mode, sync and conflict scenarios",
-      "status": "completed",
+      "status": "blocked",
       "group": "Integration & Testing",
-      "note": "PR #94 merged",
+      "note": "Checkpoint 31/39 remains blocked. PR #94 delivered the IndexedDB cache/queue/conflict stores, device identity, branch-scoped sync API, replay deduplication, temporary-ID mapping, service-worker app shell and three fictional Playwright scenarios; PR #95 recorded verification. Owner acceptance dated 2026-11-28 closed BLK-031-001 via PR #102. The same owner-acceptance record explicitly keeps checkpoints 31-37 blocked; retain this checkpoint status until checkpoint-level closure is formally reconciled.",
       "pr": 94,
       "ci": "success"
     },
@@ -535,50 +546,50 @@
       "title": "Backup, restore and security checks",
       "status": "blocked",
       "group": "Integration & Testing",
-      "note": "Checkpoint 32/39: backup/restore commands, nightly validation, blocking dependency/secret scans, Dependabot and RLS controls are implemented. Still blocked pending provider/key management and retention decisions, an isolated restore drill and PITR evidence, production configuration, independent security/privacy review and owner acceptance; BLK-032-001 and BLK-032-002 remain open."
+      "note": "Checkpoint 32/39 remains blocked. PR #97 records a local encrypted backup/restore drill: 65 public tables restored into a throwaway database and xid-target PITR restored 66 tables with before/after target-row checks. Owner accepted this local evidence; PR #101 marks BLK-032-001 verified. BLK-032-002 remains open for independent security/privacy review and production security configuration. No staging/production restore or deployment is claimed."
     },
     {
       "id": "integration-regression",
       "title": "Cross-module end-to-end regression testing",
-      "status": "completed",
+      "status": "blocked",
       "group": "Integration & Testing",
-      "note": "PR #76 merged",
+      "note": "Checkpoint 33/39 remains blocked. PR #96 records 20 successful main CI repeat runs with the @cross-module gate active. Owner acceptance dated 2026-11-28 closed BLK-033-001 via PR #102. The owner-acceptance record still explicitly keeps checkpoints 31-37 blocked; retain this status until checkpoint-level closure is formally reconciled. Latest main CI on 6e27008 is failing.",
       "pr": 76,
       "ci": "success"
     },
     {
       "id": "integration-performance",
       "title": "Performance, accessibility and usability checks",
-      "status": "completed",
+      "status": "blocked",
       "group": "Integration & Testing",
-      "note": "PR #78 merged",
+      "note": "Checkpoint 34/39 remains blocked. Owner acceptance is recorded, but BLK-034-001 remains open because manual screen-reader/assistive-technology review, participant usability evidence and production-like performance evidence are still absent. Automated quality gates do not replace these manual/production-like checks.",
       "pr": 78,
       "ci": "success"
     },
     {
       "id": "integration-bugs",
       "title": "Resolve blockers and verify fixes",
-      "status": "completed",
+      "status": "blocked",
       "group": "Integration & Testing",
-      "note": "PR #80 merged",
+      "note": "Checkpoint 35/39 remains blocked. Owner acceptance dated 2026-11-28 closed BLK-035-001 for the blocker register, templates, re-test matrix and gate policy via PR #102. The owner-acceptance record still explicitly keeps checkpoints 31-37 blocked; retain this status until checkpoint-level closure is formally reconciled.",
       "pr": 80,
       "ci": "success"
     },
     {
       "id": "release-config",
       "title": "Production configuration and deployment preparation",
-      "status": "completed",
+      "status": "blocked",
       "group": "Release & Deployment",
-      "note": "PR #82 merged",
+      "note": "Checkpoint 36/39 remains blocked. Owner acceptance of deployment preparation is recorded, but BLK-036-001 remains open: no deployment artifact, production environment configuration/secrets, staged rollout, tested rollback rehearsal or monitoring evidence exists.",
       "pr": 82,
       "ci": "success"
     },
     {
       "id": "release-acceptance",
       "title": "Final MVP acceptance against scope",
-      "status": "completed",
+      "status": "blocked",
       "group": "Release & Deployment",
-      "note": "PR #84 merged",
+      "note": "Checkpoint 37/39 remains blocked. BLK-037-001 remains open because final owner testing and independent clinical, security, privacy, accounting and jurisdictional sign-offs are not recorded; no final go/no-go decision exists.",
       "pr": 84,
       "ci": "success"
     },
@@ -589,24 +600,24 @@
       "group": "Release & Deployment",
       "pr": 93,
       "ci": "success",
-      "note": "PR #93 merged"
+      "note": "Checkpoint 38/39 is completed for the owner-accepted v1.0 documentation handover only: user/admin guides, operator runbook, support pack and release notes. This is not a software release, deployment or production-readiness approval."
     },
     {
       "id": "release-ready",
       "title": "Release readiness and launch checklist",
-      "status": "completed",
+      "status": "pending",
       "group": "Release & Deployment",
-      "note": "PR #88 merged",
+      "note": "Checkpoint 39/39 remains pending. BLK-039-001 remains open: no published release candidate/checklist, tested rollback, support coverage or dated go/no-go decision exists. PR #100 defines the v1 documentation/implementation handover scope but explicitly excludes release, deployment and launch approval. GitHub reports zero releases and zero tags.",
       "pr": 88,
       "ci": "success"
     }
   ],
   "task_steps_title": "Detailed implementation checkpoints",
-  "current_task_step_id": null,
-  "current_task_step_number": null,
+  "current_task_step_id": "release-ready",
+  "current_task_step_number": 39,
   "task_steps_total": 39,
   "queue": [],
-  "current_task": "All tracked implementation steps completed.",
+  "current_task": "Checkpoint 39/39 — Release readiness and launch checklist (pending; 5 open release blockers).",
   "current_task_percent": 0,
   "current_task_files_title": "Current task activity",
   "current_task_files": [
@@ -614,12 +625,12 @@
       "name": "Release readiness and launch checklist",
       "percent": 0,
       "status": "Pending",
-      "note": "Checkpoint 39/39 remains pending owner acceptance. PR #60/#61 recorded the missing release-readiness evidence. PR #88 (merged 26 Nov) adds a draft launch checklist, consolidated 39-step matrix, readiness contract, read-only verifier and explicit CI report step; publication, rollback rehearsal, support coverage, sign-offs, go/no-go and release records remain false. PR #89 (merged 26 Nov) records PR CI 45909334736, security scan 45909334732, post-merge CI 45909999606 and post-merge security scan 45909999797; readiness:verify covers 4 artifacts and 13 sections with 0 decisions, and the no-go gate correctly fails. Latest main HEAD is 1d26fc3fd123837634ff930d416c3a48119b1d96; exact-HEAD CI run 46042774625 and security scan 46042774602 both passed. GitHub reports 0 releases. Checkpoints 31-37 remain blocked, checkpoint 38 is owner-accepted for the v1.0 handover only, checkpoint 39 remains pending, and overall progress is 73%."
+      "note": "Checkpoint 39/39 remains pending (0% activity). Latest main is 6e270081bf3bcce917672f757ff7d5ab8b2b6fd4 (#102). Six commits/PRs #97-#102 merged since baseline e6408fc. PR #97 records local restore/PITR evidence; PR #101 verifies BLK-032-001; PR #102 records owner acceptance and closes BLK-031-001, BLK-033-001 and BLK-035-001. Blocker register: 5 open, 7 verified fixes. Checkpoints 31-37 remain blocked per the owner-acceptance record; checkpoint 38 is completed for documentation handover only; checkpoint 39 remains pending. Main CI run 46168438948 and committed-secret scan 46168438969 failed; dashboard notification run 46168449979 failed. Job logs were unavailable through the connected read interface, so failure causes are unverified. Eight Dependabot PRs #67-#74 remain open; CI fails on #69/#71/#72/#73 and passes on #67/#68/#70/#74. Releases: 0; tags: 0. Overall progress remains 73%; no percentage recalculation."
     }
   ],
   "sync_generated_at": "2026-11-29T03:17:20Z",
   "last_sync_success": "2026-11-29T03:17:20Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
-  "reviewed_on": "2026-11-27"
+  "reviewed_on": "2026-11-29"
 }
