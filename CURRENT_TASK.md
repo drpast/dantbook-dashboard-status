@@ -1,17 +1,17 @@
 # DantBook — Current Shared Task
 
-**Last checked:** 29 November 2026, 10:18 PM IST  
+**Last checked:** 29 November 2026, 10:22 PM IST<br>
 **Baseline archive:** `v0.1.2 Medical History UI` (preserved in ChatGPT Library)  
 **Current source:** `sumayanadental/dantbook-master`, branch `main`<br>
-**Latest main commit:** [702cdc5](https://github.com/sumayanadental/dantbook-master/commit/702cdc5c301b258de5ab6023fffc8e3400d6c6ac) — docs: record owner go decision for 2026-11-29 (#112)<br>
+**Latest main commit:** [045fa74](https://github.com/sumayanadental/dantbook-master/commit/045fa745de95dcbdc2e5ef6ba889c1f504ad0c3e) — docs: record local demo verification commands and outputs (#113)<br>
 **Local-demo prerelease tag:** [`v1.0.0-local-demo`](https://github.com/sumayanadental/dantbook-master/releases/tag/v1.0.0-local-demo)<br>
-**Main CI:** [run 46267736558 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46267736558)<br>
-**Security scan:** [run 46267736527 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46267736527)<br>
-**Dashboard notification:** [run 46267736539 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46267736539)
+**Main CI:** [run 46285573804 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46285573804)<br>
+**Security scan:** [run 46285573777 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46285573777)<br>
+**Dashboard notification:** [run 46285573898 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46285573898)
 
 ## Latest verified GitHub reconciliation — 29 November 2026
 
-GitHub confirms main `702cdc5`. PRs **#103–#104** established the self-contained local-demo handover and owner scope waivers, PR **#108** migrated active repository references to `sumayanadental`, PR **#109** aligned master's status records with the scope decision already published here, PR **#110** closes checkpoint 39/39 as an owner-directed local-demo scope exclusion, and PR **#112** records the owner's `go` decision:
+GitHub confirms main `045fa74`. PRs **#103–#104** established the self-contained local-demo handover and owner scope waivers, PR **#108** migrated active repository references to `sumayanadental`, PR **#109** aligned master's status records with the scope decision already published here, PR **#110** closes checkpoint 39/39 as an owner-directed local-demo scope exclusion, PR **#112** records the owner's `go` decision, and PR **#113** records the real local-demo verification commands and outputs:
 
 - **#103:** declares DantBook complete as a self-contained local demo and fixes the local account creation script; no real reviewers, external people or deployment infrastructure are required.
 - **#104:** converts the five remaining release-blocking items into explicit owner scope waivers. The blocker register now reports **0 open items, 7 verified fixes and 5 waived items**. The waivers are not verification, evidence, release approval or a go/no-go decision.
@@ -20,17 +20,18 @@ GitHub confirms main `702cdc5`. PRs **#103–#104** established the self-contain
 - **#110:** closes checkpoint 39/39 only by owner-directed v1.0 local-demo scope exclusion and recalculates progress to 100%; final acceptance remains false and no release, deployment, independent sign-off or go/no-go decision is created.
 - **#111:** adds two blank procedural templates for future rollback and owner-test evidence. The templates are draft-only; no rehearsal, owner test, sign-off, release or production-readiness claim is created. Exact-head CI [46264037010](https://github.com/sumayanadental/dantbook-master/actions/runs/46264037010) and security scan [46264037008](https://github.com/sumayanadental/dantbook-master/actions/runs/46264037008) passed on PR head `5dfa4cb`; the squash merge is `9193899`.
 - **#112:** records the owner's exact `go` decision of 2026-11-29. Owner test, independent sign-offs, support coverage and rollback rehearsal were explicitly reported as not available and remain unclaimed. Exact-head CI [46267079852](https://github.com/sumayanadental/dantbook-master/actions/runs/46267079852) and security scan [46267079912](https://github.com/sumayanadental/dantbook-master/actions/runs/46267079912) passed on PR head `f59fd99`; the squash merge is `702cdc5`. A local-demo prerelease tag `v1.0.0-local-demo` was created at that commit; it is not a production release.
+- **#113:** records the real local-demo commands and outputs on the prepared Windows machine. Exact-head CI [46285026959](https://github.com/sumayanadental/dantbook-master/actions/runs/46285026959), security scan [46285026732](https://github.com/sumayanadental/dantbook-master/actions/runs/46285026732) and notification [46285138602](https://github.com/sumayanadental/dantbook-master/actions/runs/46285138602) passed on PR head `7dc271d`; the squash merge is `045fa74`. The record covers 12 static gates, Prisma migration status, live RLS, API health/readiness, web sign-in and `30 passed (1.8m)` browser tests without recording any secret value. It adds no release or acceptance claim.
 
 Checkpoints **31–37 are completed by owner-directed v1.0 local-demo scope acceptance on 29 November 2026**, checkpoint **38 remains completed** for documentation handover only, and checkpoint **39/39 is completed by owner-directed v1.0 local-demo scope exclusion on 29 November 2026**. This is roadmap scope closure only: final acceptance remains false, and it is not verified production readiness, independent sign-off, release approval, launch approval or a production go/no-go decision. The owner's `go` decision of 2026-11-29 is recorded separately and does not change that boundary. Waived and gap evidence remains documented and is not verification.
 
 ## CI, open PRs and release state
 
-- Current main `702cdc5`: exact PR-head CI run [46267079852](https://github.com/sumayanadental/dantbook-master/actions/runs/46267079852) and security scan [46267079912](https://github.com/sumayanadental/dantbook-master/actions/runs/46267079912) passed on `f59fd99`; post-merge CI [46267736558](https://github.com/sumayanadental/dantbook-master/actions/runs/46267736558), security scan [46267736527](https://github.com/sumayanadental/dantbook-master/actions/runs/46267736527) and notification [46267736539](https://github.com/sumayanadental/dantbook-master/actions/runs/46267736539) passed on the merged SHA.
-- Local gates pass on the exact main commit: `demo:verify`, `db:check:foundation`, `blockers:check`, `blockers:no-go`, `runtime:preflight`, `scope:verify`, `operator:verify`, `readiness:verify`, `offline:verify`, `security:scan` and `git diff --check`.
+- Current main `045fa74`: exact PR-head CI run [46285026959](https://github.com/sumayanadental/dantbook-master/actions/runs/46285026959), security scan [46285026732](https://github.com/sumayanadental/dantbook-master/actions/runs/46285026732) and notification [46285138602](https://github.com/sumayanadental/dantbook-master/actions/runs/46285138602) passed on `7dc271d`; post-merge CI [46285573804](https://github.com/sumayanadental/dantbook-master/actions/runs/46285573804), security scan [46285573777](https://github.com/sumayanadental/dantbook-master/actions/runs/46285573777) and notification [46285573898](https://github.com/sumayanadental/dantbook-master/actions/runs/46285573898) passed on the merged SHA.
+- Local gates pass on the exact main commit: `demo:verify`, `db:check:foundation`, `blockers:check`, `blockers:no-go`, `runtime:preflight`, `scope:verify`, `operator:verify`, `readiness:verify`, `offline:verify`, `security:scan`, `typecheck`, `build` and `git diff --check`.
 - Releases: **1 local-demo prerelease** (`v1.0.0-local-demo`). Tags: **1** (`v1.0.0-local-demo`). Deployments: **0**. The owner's `go` decision is recorded; no production go/no-go decision, launch approval or production-readiness claim.
 - Overall progress is **100%**, recalculated from the manifest as 39 completed checkpoints out of 39. The completion basis for checkpoints 31–37 and 39 is explicit owner-directed v1.0 local-demo scope acceptance/exclusion; the percentage was not inferred from commits or CI metadata.
 - Current open PRs and their CI state are listed in the auto-sync block below.
-- GitHub REST reports **0 releases and 0 tags**. The v1.0 documentation handover is not a software release.
+- GitHub REST reports **1 prerelease and 1 tag** for master, and **0 releases, 0 tags and 0 deployment events** for the dashboard. The `v1.0` documentation handover itself is not a software release; the prerelease is a local-demo scope marker only.
 
 ## Current task
 
