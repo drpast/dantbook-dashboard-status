@@ -1,5 +1,10 @@
 
- 
+
+## 2026-11-29 — Refresh verified state after owner go decision and local-demo tag
+- Refreshed the verified master head to `702cdc5c301b258de5ab6023fffc8e3400d6c6ac` (master PR #112). Post-merge CI 46267736558, security scan 46267736527 and dashboard notification 46267736539 passed on that SHA; exact-head PR gates were CI 46267079852 and security 46267079912.
+- Recorded the real local-demo prerelease tag `v1.0.0-local-demo` at that commit. This is a scope marker only, not a production release, deployment, launch approval, final acceptance or production-readiness claim. No GitHub Deployment record was created: no environment, URL, target or confirmation of a real deployment was supplied.
+- Kept the reviewed 39/39 = 100% feed state, empty queue, null active step, no `finalAcceptance` key and active `sumayanadental` references. Updated boundary notes to reflect the recorded owner `go` decision while leaving owner test, independent sign-offs, support coverage and rollback rehearsal explicitly unavailable and unclaimed.
+
 ## 2026-11-29 — Restore reviewed dashboard state after draft-evidence PR
 - Restored the public feed to the evidence-reviewed 39/39 checkpoints = 100% state; no active checkpoint, empty queue, no finalAcceptance field, and active sumayanadental references only.
 - Refreshed the verified master head to `919389971413d1c7b84551ca50657c70595a0adf` (PR #111). Exact-head CI 46264037010 and security scan 46264037008 passed on `5dfa4cb`; post-merge security 46264673802 and notification 46264673812 passed on the merged SHA.
