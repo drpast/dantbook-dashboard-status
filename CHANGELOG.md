@@ -3768,3 +3768,6 @@
 ## 2026-11-29 - Current task wording
 - Corrected the static current-task sentence to record 0 open, 7 verified and 5 waived blockers instead of five open blockers.
 - Waivers remain local-demo scope exclusions; checkpoint 39 remains pending and overall progress remains 73%.
+## 2026-11-29 - Manifest historical wording
+- Relabeled the earlier 5-open-blocker sentence as historical; the current reconciliation remains 0 open, 7 verified and 5 waived.
+- No checkpoint status or progress percentage changed.
