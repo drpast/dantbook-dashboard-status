@@ -159,8 +159,10 @@ for step in status["task_steps"]:
     if not pr_number:
         continue
     if pr_number in merged_pr_numbers:
+        # Keep the reviewed completion basis. A merged PR is supporting evidence;
+        # it must not replace owner-directed scope acceptance notes with a bare
+        # "PR merged" label on every poll.
         step["status"] = "completed"
-        step["note"] = f"PR #{pr_number} merged"
     elif pr_number in open_pr_by_number:
         pr_item = open_pr_by_number[pr_number]
         ci_state = pr_item["ci"]["status"]

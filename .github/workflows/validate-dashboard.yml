@@ -37,7 +37,18 @@ jobs:
           assert status["overall_progress_percent"] == progress["overall_progress_percent"]
           assert status["modules"] == progress["modules"]
           assert status["milestones"] == progress["milestones"]
-          manifest_steps = {step["id"]: step for step in progress["task_steps"]}
+          steps = progress["task_steps"]
+          completed = sum(1 for step in steps if step["status"] == "completed")
+          expected_overall = round(completed * 100 / len(steps))
+          assert progress["overall_progress_percent"] == expected_overall, (
+              f"overall {progress['overall_progress_percent']}% != {completed}/{len(steps)} = {expected_overall}%")
+          manifest_steps = {step["id"]: step for step in steps}
+          for step_id in ("integration-offline", "integration-backup", "integration-regression",
+                          "integration-performance", "integration-bugs", "release-config",
+                          "release-acceptance"):
+              assert manifest_steps[step_id]["status"] == "completed", f"{step_id} is not completed"
+              assert "owner-directed" in manifest_steps[step_id]["note"], f"{step_id} lacks scope-acceptance basis"
+          assert manifest_steps["release-ready"]["status"] == "pending"
           live_steps = {step["id"]: step for step in status["task_steps"]}
           assert set(manifest_steps) == set(live_steps), "task step IDs differ from manifest"
           for step_id, step in manifest_steps.items():

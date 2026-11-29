@@ -3,38 +3,38 @@
 **Last checked:** 29 November 2026, 03:50 PM IST  
 **Baseline archive:** `v0.1.2 Medical History UI` (preserved in ChatGPT Library)  
 **Current source:** `sumayanadental/dantbook-master`, branch `main`<br>
-**Latest main commit:** [b21d2c2](https://github.com/sumayanadental/dantbook-master/commit/b21d2c2ce16791840f4ab77c89dc602665157c8e) — docs: waive remaining local-demo release blockers (#104)<br>
-**Main CI:** [run 46243860231 — failed: billing/spending limit](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860231)<br>
-**Security scan:** [run 46243860188 — failed: billing/spending limit](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860188)<br>
-**Dashboard notification:** [run 46243868448 — failed: billing/spending limit](https://github.com/sumayanadental/dantbook-master/actions/runs/46243868448)
+**Latest main commit:** [86d72c9](https://github.com/sumayanadental/dantbook-master/commit/86d72c943e72a0f291fdc137027a2fe219f25429) — docs: update transferred repository owner (#108)<br>
+**Main CI:** [run 46251255413 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46251255413)<br>
+**Security scan:** [run 46251255363 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46251255363)<br>
+**Dashboard notification:** [run 46251255428 — success](https://github.com/sumayanadental/dantbook-master/actions/runs/46251255428)
 
 ## Latest verified GitHub reconciliation — 29 November 2026
 
-Compared with the previous baseline `6e27008`, GitHub confirms two commits ahead, zero behind. PRs **#103–#104** are merged:
+GitHub confirms main `86d72c9`. PRs **#103–#104** established the self-contained local-demo handover and owner scope waivers, and PR **#108** migrated active repository references to `sumayanadental`:
 
 - **#103:** declares DantBook complete as a self-contained local demo and fixes the local account creation script; no real reviewers, external people or deployment infrastructure are required.
 - **#104:** converts the five remaining release-blocking items into explicit owner scope waivers. The blocker register now reports **0 open items, 7 verified fixes and 5 waived items**. The waivers are not verification, evidence, release approval or a go/no-go decision.
+- **#108:** updates active repository, workflow, evidence and verifier references from the former owner to `sumayanadental`; historical evidence entries remain unchanged.
 
-The owner-acceptance record and dashboard manifest still keep checkpoints **31–37 blocked**, checkpoint **38 completed** for documentation handover only, and checkpoint **39 pending**. Do not infer checkpoint completion merely from waiving an individual blocker.
+Checkpoints **31–37 are completed by owner-directed v1.0 local-demo scope acceptance on 29 November 2026**, checkpoint **38 remains completed** for documentation handover only, and checkpoint **39 remains pending**. This is scope closure, not verified production readiness, independent sign-off, release approval or a go/no-go decision. Waived and gap evidence remains documented and is not verification.
 
 ## CI, open PRs and release state
 
-- Current main `b21d2c2`: CI run [46243860231](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860231) and committed-secret scan [46243860188](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860188) failed.
-- GitHub check annotations confirm the jobs did not start because recent account payments failed or the spending limit needs to be increased. This is an infrastructure/billing block, not a code-test failure.
+- Current main `86d72c9`: CI run [46251255413](https://github.com/sumayanadental/dantbook-master/actions/runs/46251255413) and committed-secret scan [46251255363](https://github.com/sumayanadental/dantbook-master/actions/runs/46251255363) passed on the exact merged SHA; notification run [46251255428](https://github.com/sumayanadental/dantbook-master/actions/runs/46251255428) also passed.
 - Local gates pass on the exact main commit: `demo:verify`, `db:check:foundation`, `blockers:check`, `blockers:no-go`, `runtime:preflight`, `scope:verify`, `operator:verify`, `readiness:verify`, `offline:verify`, `security:scan` and `git diff --check`.
 - Releases: **0**. Tags: **0**. Deployments: **0**. No go/no-go decision, launch approval or production-readiness claim.
-- Overall progress remains **73%**; no percentage or checkpoint status was inferred from waivers, commits or CI metadata.
-- Eight open Dependabot PRs remain: #67–#74. CI passes on #67, #68, #70 and #74; CI fails on #69, #71, #72 and #73. Security scans pass on all eight PR heads.
+- Overall progress is **97%**, recalculated from the manifest as 38 completed checkpoints out of 39. The completion basis for checkpoints 31–37 is explicit owner-directed scope acceptance; the percentage was not inferred from commits or CI metadata.
+- Current open PRs and their CI state are listed in the auto-sync block below.
 - GitHub REST reports **0 releases and 0 tags**. The v1.0 documentation handover is not a software release.
 
 ## Current task
 
 **Checkpoint 39/39 — Release readiness and launch checklist**  
-Status: **Pending**. The blocker register reports 0 open items, 7 verified fixes and 5 owner-waived local-demo scope exclusions; no release blockers remain open, but the waivers are not verification or a go/no-go decision. Checkpoints 31–37 remain blocked, 38 is completed for documentation handover only, and 39 is pending. No software release, tag, deployment, rollback rehearsal or go/no-go approval is recorded.
+Status: **Pending**. The blocker register reports 0 open items, 7 verified fixes and 5 owner-waived local-demo scope exclusions; no release blockers remain open, but the waivers are not verification or a go/no-go decision. Checkpoints 31–37 are completed for owner-directed v1.0 local-demo scope acceptance only, 38 is completed for documentation handover only, and 39 remains pending. No software release, tag, deployment, rollback rehearsal or go/no-go approval is recorded.
 
-**Overall progress remains 73%.** The percentage was not recalculated from commit or PR counts. The milestone/module percentage inconsistency remains unresolved pending a separate evidence review.
+**Overall progress is 97%** (38/39 completed checkpoints). Module and milestone percentages now use the completed-checkpoint ratio for their checkpoint groups; the integration/release milestone is 10/11 = 91%. These percentages do not imply release approval, independent sign-off or production readiness.
 
-No DantBook repository files were changed.
+This dashboard PR records the owner-directed scope closure and does not change master application code, runtime rate-limit defaults or blocker evidence.
 
 <!-- AUTO-SYNC START -->
 ## Automatically verified GitHub snapshot
