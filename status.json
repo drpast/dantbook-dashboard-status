@@ -6,7 +6,7 @@
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
   "current_master": "v1.0 local-demo handover (live main b21d2c2ce16791840f4ab77c89dc602665157c8e; baseline archive v0.1.2)",
-  "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Draft checklist, matrix and readiness contract are present. The blocker register reports 0 open, 7 verified and 5 owner-waived items; the waivers are scope exclusions, not a go/no-go decision. No published checklist, release tag, deployment, tested rollback, support coverage or dated go/no-go decision exists. Latest main is b21d2c2ce16791840f4ab77c89dc602665157c8e; current CI run 46243860231 and security scan 46243860188 did not start because of GitHub account billing/spending limits. Local gates pass. Releases: 0; tags: 0; deployments: 0. Overall remains 73%. | Open PRs: #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI in_progress",
+  "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Draft checklist, matrix and readiness contract are present. The blocker register reports 0 open, 7 verified and 5 owner-waived items; the waivers are scope exclusions, not a go/no-go decision. No published checklist, release tag, deployment, tested rollback, support coverage or dated go/no-go decision exists. Latest main is b21d2c2ce16791840f4ab77c89dc602665157c8e; current CI run 46243860231 and security scan 46243860188 did not start because of GitHub account billing/spending limits. Local gates pass. Releases: 0; tags: 0; deployments: 0. Overall remains 73%. | Open PRs: #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
   "modules": [
     {
       "name": "Engineering foundation",
@@ -108,7 +108,7 @@
     "main_commit": "86d72c943e72a0f291fdc137027a2fe219f25429",
     "main_commit_url": "https://github.com/sumayanadental/dantbook-master/commit/86d72c943e72a0f291fdc137027a2fe219f25429",
     "main_commit_message": "docs: update transferred repository owner (#108)",
-    "main_ci_status": "in_progress",
+    "main_ci_status": "success",
     "main_workflow_run_id": 46251255413,
     "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46251255413",
     "open_pull_requests": [
@@ -251,7 +251,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "29 November 2026, 03:43 PM IST"
+    "verified_at": "29 November 2026, 03:50 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -620,8 +620,8 @@
       "note": "Checkpoint 39/39 remains pending. Draft checklist, matrix and readiness contract are present. The blocker register reports 0 open, 7 verified and 5 owner-waived items; the waivers are scope exclusions, not a go/no-go decision. No published checklist, release tag, deployment, tested rollback, support coverage or dated go/no-go decision exists. Latest main is b21d2c2ce16791840f4ab77c89dc602665157c8e; current CI run 46243860231 and security scan 46243860188 did not start because of GitHub account billing/spending limits. Local gates pass. Releases: 0; tags: 0; deployments: 0. Overall remains 73%."
     }
   ],
-  "sync_generated_at": "2026-11-29T10:13:45Z",
-  "last_sync_success": "2026-11-29T10:13:45Z",
+  "sync_generated_at": "2026-11-29T10:20:58Z",
+  "last_sync_success": "2026-11-29T10:20:58Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
