@@ -1,5 +1,10 @@
 
 
+## 2026-11-29 — Refresh verified state after local-demo verification record
+- Refreshed the verified master head to `045fa745de95dcbdc2e5ef6ba889c1f504ad0c3e` (master PR #113). Exact-head PR gates were CI 46285026959, security scan 46285026732 and notification 46285138602 on `7dc271d`; post-merge CI 46285573804, security scan 46285573777 and notification 46285573898 passed on the merged SHA.
+- PR #113 records the real local-demo commands and outputs: 12 static gates, Prisma schema up to date with 20 migrations, live RLS passing across 60 tables after a local non-superuser role correction, API health/readiness HTTP 200, web sign-in HTTP 200, and `30 passed (1.8m)` browser tests. No secret value was recorded.
+- Kept the reviewed 39/39 = 100% feed state, empty queue, null active step, no `finalAcceptance` key and active `sumayanadental` references. This is local-demo verification evidence only; no owner test, independent sign-off, support coverage, rollback rehearsal, deployment, release, launch approval or production-readiness claim is added.
+
 ## 2026-11-29 — Refresh verified state after owner go decision and local-demo tag
 - Refreshed the verified master head to `702cdc5c301b258de5ab6023fffc8e3400d6c6ac` (master PR #112). Post-merge CI 46267736558, security scan 46267736527 and dashboard notification 46267736539 passed on that SHA; exact-head PR gates were CI 46267079852 and security 46267079912.
 - Recorded the real local-demo prerelease tag `v1.0.0-local-demo` at that commit. This is a scope marker only, not a production release, deployment, launch approval, final acceptance or production-readiness claim. No GitHub Deployment record was created: no environment, URL, target or confirmation of a real deployment was supplied.
