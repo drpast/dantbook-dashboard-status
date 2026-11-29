@@ -108,7 +108,7 @@
     "main_commit": "8f733ffef231c6b571e2e6274a21b2ff18235e5a",
     "main_commit_url": "https://github.com/sumayanadental/dantbook-master/commit/8f733ffef231c6b571e2e6274a21b2ff18235e5a",
     "main_commit_message": "docs: close checkpoint 39 as local-demo scope exclusion (#110)",
-    "main_ci_status": "in_progress",
+    "main_ci_status": "success",
     "main_workflow_run_id": 46262160625,
     "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46262160625",
     "open_pull_requests": [
@@ -251,7 +251,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "29 November 2026, 05:55 PM IST"
+    "verified_at": "29 November 2026, 06:02 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -618,8 +618,8 @@
       "note": "Checkpoint 39/39 completed by owner-directed v1.0 local-demo scope exclusion on 2026-11-29. Publication, rollback rehearsal, support coverage and a dated go/no-go decision remain outside v1.0 local-demo scope; waivers are scope exclusions, not verification or approval. Blocker register: 0 open, 7 verified and 5 waived. Overall is 100%, but final acceptance remains false: no release, tag, deployment, launch approval, go/no-go decision or production-readiness claim exists."
     }
   ],
-  "sync_generated_at": "2026-11-29T12:25:23Z",
-  "last_sync_success": "2026-11-29T12:25:23Z",
+  "sync_generated_at": "2026-11-29T12:32:35Z",
+  "last_sync_success": "2026-11-29T12:32:35Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
