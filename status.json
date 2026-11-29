@@ -115,11 +115,11 @@
       {
         "number": 113,
         "title": "docs: record local demo verification commands and outputs",
-        "state": "open-draft",
+        "state": "open",
         "url": "https://github.com/sumayanadental/dantbook-master/pull/113",
         "head_branch": "docs/local-demo-verification-record-2026-11-29",
         "head_sha": "7dc271d9e9dafb4cd583bc7df97cef0f1783544a",
-        "updated_at": "2026-11-29T16:37:02Z",
+        "updated_at": "2026-11-29T16:38:16Z",
         "ci": {
           "status": "in_progress",
           "run_id": 46285026959,
@@ -250,7 +250,7 @@
     ],
     "open_pull_request": 113,
     "pull_request_title": "docs: record local demo verification commands and outputs",
-    "pull_request_state": "open-draft",
+    "pull_request_state": "open",
     "ci_status": "in_progress",
     "workflow_run_id": 46285026959,
     "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46285026959",
@@ -266,7 +266,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "29 November 2026, 10:07 PM IST"
+    "verified_at": "29 November 2026, 10:08 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -633,8 +633,8 @@
       "note": "Checkpoint 39/39 completed by owner-directed v1.0 local-demo scope exclusion on 2026-11-29. Publication, rollback rehearsal, support coverage and final acceptance remain outside v1.0 local-demo scope; waivers are scope exclusions, not verification or approval. The owner supplied a `go` decision on 2026-11-29 and the local-demo prerelease tag `v1.0.0-local-demo` was created after that decision; neither supplies owner test evidence, independent sign-off, support coverage, rollback rehearsal, launch approval or final acceptance. Blocker register: 0 open, 7 verified and 5 waived. Overall is 100%, but final acceptance remains false: no release approval, deployment, launch approval, production go/no-go decision or production-readiness claim exists."
     }
   ],
-  "sync_generated_at": "2026-11-29T16:37:22Z",
-  "last_sync_success": "2026-11-29T16:37:22Z",
+  "sync_generated_at": "2026-11-29T16:38:34Z",
+  "last_sync_success": "2026-11-29T16:38:34Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
