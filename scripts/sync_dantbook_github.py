@@ -148,9 +148,13 @@ status["task_steps_total"] = progress.get("task_steps_total", len(progress.get("
 status["current_task_files"] = progress.get("current_task_files", [])
 status["current_task_percent"] = progress.get("current_task_percent", 0)
 status["current_task_files_title"] = progress.get("current_task_files_title", "Current task activity")
-# PR-backed steps are refreshed from live GitHub state on every poll.
+# PR-backed steps are refreshed from live GitHub state on every poll, except
+# evidence-reviewed gap steps: a merged PR must not auto-complete a checkpoint
+# that the reviewed manifest still marks blocked or pending.
 open_pr_by_number = {p["number"]: p for p in pr_data}
 for step in status["task_steps"]:
+    if step.get("status") in ("blocked", "pending"):
+        continue
     pr_number = step.get("pr")
     if not pr_number:
         continue
@@ -190,8 +194,13 @@ if len(acceptance_steps) == 2 and merge_step:
     else:
         merge_step["status"] = "pending"
         merge_step["note"] = "Waiting for both acceptance PR checks to pass"
+# Prefer the evidence-reviewed active checkpoint; fall back to live activity only
+# when the reviewed step is already complete.
+reviewed_step_id = progress.get("current_task_step_id")
+active_step = next((x for x in status["task_steps"] if x["id"] == reviewed_step_id and x["status"] != "completed"), None)
 # Pick the live active step automatically: in-progress, then review-ready, then draft-checks-passed, then pending.
-active_step = next((x for x in status["task_steps"] if x["status"] == "in-progress"), None)
+if active_step is None:
+    active_step = next((x for x in status["task_steps"] if x["status"] == "in-progress"), None)
 if active_step is None:
     active_step = next((x for x in status["task_steps"] if x["status"] in ("review", "checks-passed-draft")), None)
 if active_step is None:

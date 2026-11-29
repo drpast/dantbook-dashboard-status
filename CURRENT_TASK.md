@@ -3,36 +3,27 @@
 **Last checked:** 29 November 2026, 09:21 AM IST  
 **Baseline archive:** `v0.1.2 Medical History UI` (preserved in ChatGPT Library)  
 **Current source:** `drpast/dantbook-master`, branch `main`  
-**Latest main commit:** [6e27008](https://github.com/drpast/dantbook-master/commit/6e270081bf3bcce917672f757ff7d5ab8b2b6fd4) — fix: record owner acceptance and close accepted blockers (#102)  
-**Main CI:** [run 46168438948 — failed](https://github.com/drpast/dantbook-master/actions/runs/46168438948)  
-**Security scan:** [run 46168438969 — failed](https://github.com/drpast/dantbook-master/actions/runs/46168438969)  
-**Dashboard notification:** [run 46168449979 — failed](https://github.com/drpast/dantbook-master/actions/runs/46168449979)
+**Latest main commit:** [b21d2c2](https://github.com/drpast/dantbook-master/commit/b21d2c2ce16791840f4ab77c89dc602665157c8e) — docs: waive remaining local-demo release blockers (#104)<br>
+**Main CI:** [run 46243860231 — failed: billing/spending limit](https://github.com/drpast/dantbook-master/actions/runs/46243860231)<br>
+**Security scan:** [run 46243860188 — failed: billing/spending limit](https://github.com/drpast/dantbook-master/actions/runs/46243860188)<br>
+**Dashboard notification:** [run 46243868448 — failed: billing/spending limit](https://github.com/drpast/dantbook-master/actions/runs/46243868448)
 
 ## Latest verified GitHub reconciliation — 29 November 2026
 
-Compared with the previous baseline `e6408fc`, GitHub confirms six commits ahead, zero behind. PRs **#97–#102** are merged:
+Compared with the previous baseline `6e27008`, GitHub confirms two commits ahead, zero behind. PRs **#103–#104** are merged:
 
-- **#97:** records a local encrypted backup/restore drill: 65 public tables restored into a throwaway database and xid-target PITR restored 66 tables with before/after target-row checks. Owner accepted this local evidence; no production deployment is claimed.
-- **#98–#99:** add a manual self-hosted Windows runner check and correct its shell from `pwsh` to Windows PowerShell 5.1. The available evidence does not establish a successful post-fix runner validation.
-- **#100:** defines the v1 documentation and implementation handover scope; release, deployment, launch approval and production readiness are explicitly excluded.
-- **#101:** marks `BLK-032-001` verified using the owner-accepted local restore/PITR evidence.
-- **#102:** records owner acceptance dated 28 November and closes `BLK-031-001`, `BLK-033-001` and `BLK-035-001`.
+- **#103:** declares DantBook complete as a self-contained local demo and fixes the local account creation script; no real reviewers, external people or deployment infrastructure are required.
+- **#104:** converts the five remaining release-blocking items into explicit owner scope waivers. The blocker register now reports **0 open items, 7 verified fixes and 5 waived items**. The waivers are not verification, evidence, release approval or a go/no-go decision.
 
-The blocker register now reports **5 open blockers and 7 verified fixes**:
-- `BLK-032-002`: independent security/privacy review and production security configuration.
-- `BLK-034-001`: manual screen-reader, participant usability and production-like performance evidence.
-- `BLK-036-001`: production rollout, environment secrets and tested rollback.
-- `BLK-037-001`: final MVP acceptance and independent sign-offs.
-- `BLK-039-001`: published launch checklist, support coverage and dated go/no-go decision.
-
-The owner-acceptance record explicitly keeps checkpoints **31–37 blocked**, checkpoint **38 completed** for documentation handover only, and checkpoint **39 pending**. Do not infer checkpoint completion merely from closure of an individual blocker.
+The owner-acceptance record and dashboard manifest still keep checkpoints **31–37 blocked**, checkpoint **38 completed** for documentation handover only, and checkpoint **39 pending**. Do not infer checkpoint completion merely from waiving an individual blocker.
 
 ## CI, open PRs and release state
 
-- Latest main CI failed: [46168438948](https://github.com/drpast/dantbook-master/actions/runs/46168438948).
-- Latest committed-secret scan failed: [46168438969](https://github.com/drpast/dantbook-master/actions/runs/46168438969).
-- Dashboard notification workflow failed: [46168449979](https://github.com/drpast/dantbook-master/actions/runs/46168449979). The notification workflow also failed on all eight open Dependabot PR heads.
-- Job logs were unavailable through the connected read interface; failure causes are therefore **unverified**, not guessed.
+- Current main `b21d2c2`: CI run [46243860231](https://github.com/drpast/dantbook-master/actions/runs/46243860231) and committed-secret scan [46243860188](https://github.com/drpast/dantbook-master/actions/runs/46243860188) failed.
+- GitHub check annotations confirm the jobs did not start because recent account payments failed or the spending limit needs to be increased. This is an infrastructure/billing block, not a code-test failure.
+- Local gates pass on the exact main commit: `demo:verify`, `db:check:foundation`, `blockers:check`, `blockers:no-go`, `runtime:preflight`, `scope:verify`, `operator:verify`, `readiness:verify`, `offline:verify`, `security:scan` and `git diff --check`.
+- Releases: **0**. Tags: **0**. Deployments: **0**. No go/no-go decision, launch approval or production-readiness claim.
+- Overall progress remains **73%**; no percentage or checkpoint status was inferred from waivers, commits or CI metadata.
 - Eight open Dependabot PRs remain: #67–#74. CI passes on #67, #68, #70 and #74; CI fails on #69, #71, #72 and #73. Security scans pass on all eight PR heads.
 - GitHub REST reports **0 releases and 0 tags**. The v1.0 documentation handover is not a software release.
 

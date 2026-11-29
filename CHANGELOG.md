@@ -3751,3 +3751,10 @@
 - Main CI: failure.
 - Open PRs: #73 build(deps-dev): bump prisma from 6.19.3 to 7.10.1 (open, CI failure); #74 build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15 (open, CI success); #72 build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.0 (open, CI failure); #71 build(deps): bump @nestjs/core from 11.2.11 to 12.6.0 (open, CI failure); #70 build(deps): bump dotenv from 16.6.1 to 18.0.10 (open, CI success); #69 build(deps): bump @nestjs/common from 11.2.11 to 12.6.0 (open, CI failure); #68 build(deps): bump actions/checkout from 4 to 7 (open, CI success); #67 build(deps): bump actions/setup-node from 4 to 7 (open, CI success).
 - Progress manifest reviewed 2026-11-29; overall progress 73%. Progress percentages unchanged; checkpoint/task state may have changed.
+## 2026-11-29 - Final dashboard sync preparation
+- Reconciled dashboard tracker metadata to DantBook main b21d2c2ce16791840f4ab77c89dc602665157c8e (PRs #103 and #104).
+- Blocker register now reports 0 open items, 7 verified fixes and 5 owner-waived local-demo scope exclusions. Waivers are not verification, evidence, release approval or a go/no-go decision.
+- Checkpoints 31-37 remain blocked, checkpoint 38 remains accepted for documentation handover only, checkpoint 39 remains pending, and overall progress remains 73%.
+- GitHub CI, security and notification jobs on current main did not start because of account billing/spending limits; local gates pass on the exact commit.
+- Auto-sync now preserves evidence-reviewed `blocked` and `pending` checkpoint statuses, and validation rejects PR-backed false completion.
+- Releases: 0. Tags: 0. Deployments: 0. No release, tag, deployment, go/no-go decision or production-readiness claim.
