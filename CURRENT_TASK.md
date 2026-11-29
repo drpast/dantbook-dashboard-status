@@ -2,11 +2,11 @@
 
 **Last checked:** 29 November 2026, 02:22 PM IST  
 **Baseline archive:** `v0.1.2 Medical History UI` (preserved in ChatGPT Library)  
-**Current source:** `drpast/dantbook-master`, branch `main`  
-**Latest main commit:** [b21d2c2](https://github.com/drpast/dantbook-master/commit/b21d2c2ce16791840f4ab77c89dc602665157c8e) — docs: waive remaining local-demo release blockers (#104)<br>
-**Main CI:** [run 46243860231 — failed: billing/spending limit](https://github.com/drpast/dantbook-master/actions/runs/46243860231)<br>
-**Security scan:** [run 46243860188 — failed: billing/spending limit](https://github.com/drpast/dantbook-master/actions/runs/46243860188)<br>
-**Dashboard notification:** [run 46243868448 — failed: billing/spending limit](https://github.com/drpast/dantbook-master/actions/runs/46243868448)
+**Current source:** `sumayanadental/dantbook-master`, branch `main`<br>
+**Latest main commit:** [b21d2c2](https://github.com/sumayanadental/dantbook-master/commit/b21d2c2ce16791840f4ab77c89dc602665157c8e) — docs: waive remaining local-demo release blockers (#104)<br>
+**Main CI:** [run 46243860231 — failed: billing/spending limit](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860231)<br>
+**Security scan:** [run 46243860188 — failed: billing/spending limit](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860188)<br>
+**Dashboard notification:** [run 46243868448 — failed: billing/spending limit](https://github.com/sumayanadental/dantbook-master/actions/runs/46243868448)
 
 ## Latest verified GitHub reconciliation — 29 November 2026
 
@@ -19,7 +19,7 @@ The owner-acceptance record and dashboard manifest still keep checkpoints **31�
 
 ## CI, open PRs and release state
 
-- Current main `b21d2c2`: CI run [46243860231](https://github.com/drpast/dantbook-master/actions/runs/46243860231) and committed-secret scan [46243860188](https://github.com/drpast/dantbook-master/actions/runs/46243860188) failed.
+- Current main `b21d2c2`: CI run [46243860231](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860231) and committed-secret scan [46243860188](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860188) failed.
 - GitHub check annotations confirm the jobs did not start because recent account payments failed or the spending limit needs to be increased. This is an infrastructure/billing block, not a code-test failure.
 - Local gates pass on the exact main commit: `demo:verify`, `db:check:foundation`, `blockers:check`, `blockers:no-go`, `runtime:preflight`, `scope:verify`, `operator:verify`, `readiness:verify`, `offline:verify`, `security:scan` and `git diff --check`.
 - Releases: **0**. Tags: **0**. Deployments: **0**. No go/no-go decision, launch approval or production-readiness claim.
@@ -41,9 +41,9 @@ No DantBook repository files were changed.
 
 **Checked:** 29 November 2026, 02:22 PM IST
 
-- Open PRs: [#73 — build(deps-dev): bump prisma from 6.19.3 to 7.10.1](https://github.com/drpast/dantbook-master/pull/73) (open; CI **failure**); [#74 — build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15](https://github.com/drpast/dantbook-master/pull/74) (open; CI **success**); [#72 — build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.0](https://github.com/drpast/dantbook-master/pull/72) (open; CI **failure**); [#71 — build(deps): bump @nestjs/core from 11.2.11 to 12.6.0](https://github.com/drpast/dantbook-master/pull/71) (open; CI **failure**); [#70 — build(deps): bump dotenv from 16.6.1 to 18.0.10](https://github.com/drpast/dantbook-master/pull/70) (open; CI **success**); [#69 — build(deps): bump @nestjs/common from 11.2.11 to 12.6.0](https://github.com/drpast/dantbook-master/pull/69) (open; CI **failure**); [#68 — build(deps): bump actions/checkout from 4 to 7](https://github.com/drpast/dantbook-master/pull/68) (open; CI **success**); [#67 — build(deps): bump actions/setup-node from 4 to 7](https://github.com/drpast/dantbook-master/pull/67) (open; CI **success**)
-- Main CI: **failure** ([run](https://github.com/drpast/dantbook-master/actions/runs/46243860231))
-- Main commit: [b21d2c2](https://github.com/drpast/dantbook-master/commit/b21d2c2ce16791840f4ab77c89dc602665157c8e) — docs: waive remaining local-demo release blockers (#104)
+- Open PRs: [#73 — build(deps-dev): bump prisma from 6.19.3 to 7.10.1](https://github.com/sumayanadental/dantbook-master/pull/73) (open; CI **failure**); [#74 — build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15](https://github.com/sumayanadental/dantbook-master/pull/74) (open; CI **success**); [#72 — build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.0](https://github.com/sumayanadental/dantbook-master/pull/72) (open; CI **failure**); [#71 — build(deps): bump @nestjs/core from 11.2.11 to 12.6.0](https://github.com/sumayanadental/dantbook-master/pull/71) (open; CI **failure**); [#70 — build(deps): bump dotenv from 16.6.1 to 18.0.10](https://github.com/sumayanadental/dantbook-master/pull/70) (open; CI **success**); [#69 — build(deps): bump @nestjs/common from 11.2.11 to 12.6.0](https://github.com/sumayanadental/dantbook-master/pull/69) (open; CI **failure**); [#68 — build(deps): bump actions/checkout from 4 to 7](https://github.com/sumayanadental/dantbook-master/pull/68) (open; CI **success**); [#67 — build(deps): bump actions/setup-node from 4 to 7](https://github.com/sumayanadental/dantbook-master/pull/67) (open; CI **success**)
+- Main CI: **failure** ([run](https://github.com/sumayanadental/dantbook-master/actions/runs/46243860231))
+- Main commit: [b21d2c2](https://github.com/sumayanadental/dantbook-master/commit/b21d2c2ce16791840f4ab77c89dc602665157c8e) — docs: waive remaining local-demo release blockers (#104)
 - Progress manifest reviewed: **2026-11-29**; overall **73%**.
 - PR work is not treated as merged or complete; progress is changed only from evidence-reviewed manifest.
 
