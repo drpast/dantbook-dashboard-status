@@ -5,6 +5,7 @@
 - Overall progress was recalculated from the manifest as 39/39 completed checkpoints = 100%. Module percentages remain 100%; the integration/release milestone is 11/11 = 100% as a group checkpoint-count ratio only.
 - Final acceptance remains false. No release, tag, deployment, launch, go/no-go decision or production-readiness claim is made; no product readiness verifier state was changed by this dashboard update.
 - Validation now requires checkpoint 39 to be completed with an owner-directed basis and no active step; auto-sync preserves the reviewed scope-exclusion note for PR #88.
+- Refreshed the published master head to `8f733ffef231c6b571e2e6274a21b2ff18235e5a` (PR #110), with exact-head CI 46262160625, security scan 46262160646 and dashboard notification 46262160622 passing.
 
 ## 2026-11-29 — Owner-directed local-demo scope closure
 - Refreshed the published master head to `e225b5494f589f6287fecc604f956c024d4b9702` (PR #109), with exact-head CI 46254555801, security scan 46254555850 and dashboard notification 46255043235 passing. No application code, runtime rate-limit defaults or blocker evidence changed.
@@ -3841,5 +3842,40 @@
 ## 2026-11-29 — GitHub/progress sync
 - Verified main commit: e225b5494f589f6287fecc604f956c024d4b9702 (docs: record owner-directed local-demo scope acceptance for checkpoints 31-37 (#109)).
 - Main CI: success.
+- Open PRs: #107 build(deps): bump @nestjs/core from 11.2.11 to 12.6.2 (open, CI failure); #106 build(deps): bump @nestjs/common from 11.2.11 to 12.6.2 (open, CI failure); #105 build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2 (open, CI failure); #73 build(deps-dev): bump prisma from 6.19.3 to 7.10.1 (open, CI failure); #74 build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15 (open, CI success); #70 build(deps): bump dotenv from 16.6.1 to 18.0.10 (open, CI success); #68 build(deps): bump actions/checkout from 4 to 7 (open, CI success); #67 build(deps): bump actions/setup-node from 4 to 7 (open, CI success).
+- Progress manifest reviewed 2026-11-29; overall progress 97%. Progress percentages unchanged; checkpoint/task state may have changed.
+
+
+## 2026-11-29 — GitHub/progress sync
+- Verified main commit: e225b5494f589f6287fecc604f956c024d4b9702 (docs: record owner-directed local-demo scope acceptance for checkpoints 31-37 (#109)).
+- Main CI: success.
+- Open PRs: #107 build(deps): bump @nestjs/core from 11.2.11 to 12.6.2 (open, CI failure); #106 build(deps): bump @nestjs/common from 11.2.11 to 12.6.2 (open, CI failure); #105 build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2 (open, CI failure); #73 build(deps-dev): bump prisma from 6.19.3 to 7.10.1 (open, CI failure); #74 build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15 (open, CI success); #70 build(deps): bump dotenv from 16.6.1 to 18.0.10 (open, CI success); #68 build(deps): bump actions/checkout from 4 to 7 (open, CI success); #67 build(deps): bump actions/setup-node from 4 to 7 (open, CI success).
+- Progress manifest reviewed 2026-11-29; overall progress 97%. Progress percentages unchanged; checkpoint/task state may have changed.
+
+
+## 2026-11-29 — GitHub/progress sync
+- Verified main commit: e225b5494f589f6287fecc604f956c024d4b9702 (docs: record owner-directed local-demo scope acceptance for checkpoints 31-37 (#109)).
+- Main CI: success.
+- Open PRs: #107 build(deps): bump @nestjs/core from 11.2.11 to 12.6.2 (open, CI failure); #106 build(deps): bump @nestjs/common from 11.2.11 to 12.6.2 (open, CI failure); #105 build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2 (open, CI failure); #73 build(deps-dev): bump prisma from 6.19.3 to 7.10.1 (open, CI failure); #74 build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15 (open, CI success); #70 build(deps): bump dotenv from 16.6.1 to 18.0.10 (open, CI success); #68 build(deps): bump actions/checkout from 4 to 7 (open, CI success); #67 build(deps): bump actions/setup-node from 4 to 7 (open, CI success).
+- Progress manifest reviewed 2026-11-29; overall progress 97%. Progress percentages unchanged; checkpoint/task state may have changed.
+
+
+## 2026-11-29 — GitHub/progress sync
+- Verified main commit: e225b5494f589f6287fecc604f956c024d4b9702 (docs: record owner-directed local-demo scope acceptance for checkpoints 31-37 (#109)).
+- Main CI: success.
+- Open PRs: #110 docs: close checkpoint 39 as local-demo scope exclusion (open, CI in_progress); #107 build(deps): bump @nestjs/core from 11.2.11 to 12.6.2 (open, CI failure); #106 build(deps): bump @nestjs/common from 11.2.11 to 12.6.2 (open, CI failure); #105 build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2 (open, CI failure); #73 build(deps-dev): bump prisma from 6.19.3 to 7.10.1 (open, CI failure); #74 build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15 (open, CI success); #70 build(deps): bump dotenv from 16.6.1 to 18.0.10 (open, CI success); #68 build(deps): bump actions/checkout from 4 to 7 (open, CI success); #67 build(deps): bump actions/setup-node from 4 to 7 (open, CI success).
+- Progress manifest reviewed 2026-11-29; overall progress 97%. Progress percentages unchanged; checkpoint/task state may have changed.
+
+
+## 2026-11-29 — GitHub/progress sync
+- Verified main commit: e225b5494f589f6287fecc604f956c024d4b9702 (docs: record owner-directed local-demo scope acceptance for checkpoints 31-37 (#109)).
+- Main CI: success.
+- Open PRs: #110 docs: close checkpoint 39 as local-demo scope exclusion (open, CI success); #107 build(deps): bump @nestjs/core from 11.2.11 to 12.6.2 (open, CI failure); #106 build(deps): bump @nestjs/common from 11.2.11 to 12.6.2 (open, CI failure); #105 build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2 (open, CI failure); #73 build(deps-dev): bump prisma from 6.19.3 to 7.10.1 (open, CI failure); #74 build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15 (open, CI success); #70 build(deps): bump dotenv from 16.6.1 to 18.0.10 (open, CI success); #68 build(deps): bump actions/checkout from 4 to 7 (open, CI success); #67 build(deps): bump actions/setup-node from 4 to 7 (open, CI success).
+- Progress manifest reviewed 2026-11-29; overall progress 97%. Progress percentages unchanged; checkpoint/task state may have changed.
+
+
+## 2026-11-29 — GitHub/progress sync
+- Verified main commit: 8f733ffef231c6b571e2e6274a21b2ff18235e5a (docs: close checkpoint 39 as local-demo scope exclusion (#110)).
+- Main CI: in_progress.
 - Open PRs: #107 build(deps): bump @nestjs/core from 11.2.11 to 12.6.2 (open, CI failure); #106 build(deps): bump @nestjs/common from 11.2.11 to 12.6.2 (open, CI failure); #105 build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2 (open, CI failure); #73 build(deps-dev): bump prisma from 6.19.3 to 7.10.1 (open, CI failure); #74 build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15 (open, CI success); #70 build(deps): bump dotenv from 16.6.1 to 18.0.10 (open, CI success); #68 build(deps): bump actions/checkout from 4 to 7 (open, CI success); #67 build(deps): bump actions/setup-node from 4 to 7 (open, CI success).
 - Progress manifest reviewed 2026-11-29; overall progress 97%. Progress percentages unchanged; checkpoint/task state may have changed.
