@@ -30,7 +30,7 @@ The owner-acceptance record and dashboard manifest still keep checkpoints **31�
 ## Current task
 
 **Checkpoint 39/39 — Release readiness and launch checklist**  
-Status: **Pending / blocked**. Five release blockers remain. Checkpoints 31–37 remain blocked, 38 is completed for documentation handover only, and 39 is pending. No software release, tag, deployment, rollback rehearsal or go/no-go approval is recorded.
+Status: **Pending**. The blocker register reports 0 open items, 7 verified fixes and 5 owner-waived local-demo scope exclusions; no release blockers remain open, but the waivers are not verification or a go/no-go decision. Checkpoints 31–37 remain blocked, 38 is completed for documentation handover only, and 39 is pending. No software release, tag, deployment, rollback rehearsal or go/no-go approval is recorded.
 
 **Overall progress remains 73%.** The percentage was not recalculated from commit or PR counts. The milestone/module percentage inconsistency remains unresolved pending a separate evidence review.
 
