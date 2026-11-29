@@ -106,24 +106,24 @@
   "latest_verified_snapshot": {
     "checked_on": "2026-11-29",
     "main_commit": "b21d2c2ce16791840f4ab77c89dc602665157c8e",
-    "main_commit_url": "https://github.com/drpast/dantbook-master/commit/b21d2c2ce16791840f4ab77c89dc602665157c8e",
+    "main_commit_url": "https://github.com/sumayanadental/dantbook-master/commit/b21d2c2ce16791840f4ab77c89dc602665157c8e",
     "main_commit_message": "docs: waive remaining local-demo release blockers (#104)",
     "main_ci_status": "failure",
     "main_workflow_run_id": 46243860231,
-    "main_workflow_run_url": "https://github.com/drpast/dantbook-master/actions/runs/46243860231",
+    "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46243860231",
     "open_pull_requests": [
       {
         "number": 73,
         "title": "build(deps-dev): bump prisma from 6.19.3 to 7.10.1",
         "state": "open",
-        "url": "https://github.com/drpast/dantbook-master/pull/73",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/73",
         "head_branch": "dependabot/npm_and_yarn/prisma-7.10.1",
         "head_sha": "3191f5aac07c698b54fbc9d6c81d5e1be7e417ae",
         "updated_at": "2026-11-26T18:26:42Z",
         "ci": {
           "status": "failure",
           "run_id": 45875977629,
-          "url": "https://github.com/drpast/dantbook-master/actions/runs/45875977629",
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45875977629",
           "workflow_name": "CI"
         }
       },
@@ -131,14 +131,14 @@
         "number": 74,
         "title": "build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15",
         "state": "open",
-        "url": "https://github.com/drpast/dantbook-master/pull/74",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/74",
         "head_branch": "dependabot/npm_and_yarn/nestjs/cli-12.0.15",
         "head_sha": "0203539443d65696074073515782fb50d20297d7",
         "updated_at": "2026-11-26T18:26:31Z",
         "ci": {
           "status": "success",
           "run_id": 45875954822,
-          "url": "https://github.com/drpast/dantbook-master/actions/runs/45875954822",
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45875954822",
           "workflow_name": "CI"
         }
       },
@@ -146,14 +146,14 @@
         "number": 72,
         "title": "build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.0",
         "state": "open",
-        "url": "https://github.com/drpast/dantbook-master/pull/72",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/72",
         "head_branch": "dependabot/npm_and_yarn/nestjs/platform-express-12.6.0",
         "head_sha": "595fb3fa03e888b272ff55ebf17c2b7a78d12fb9",
         "updated_at": "2026-11-26T17:07:31Z",
         "ci": {
           "status": "failure",
           "run_id": 45864991856,
-          "url": "https://github.com/drpast/dantbook-master/actions/runs/45864991856",
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864991856",
           "workflow_name": "CI"
         }
       },
@@ -161,14 +161,14 @@
         "number": 71,
         "title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.0",
         "state": "open",
-        "url": "https://github.com/drpast/dantbook-master/pull/71",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/71",
         "head_branch": "dependabot/npm_and_yarn/nestjs/core-12.6.0",
         "head_sha": "99c4ab209e59c652877df7a415e9282238424493",
         "updated_at": "2026-11-26T17:07:20Z",
         "ci": {
           "status": "failure",
           "run_id": 45864958781,
-          "url": "https://github.com/drpast/dantbook-master/actions/runs/45864958781",
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864958781",
           "workflow_name": "CI"
         }
       },
@@ -176,14 +176,14 @@
         "number": 70,
         "title": "build(deps): bump dotenv from 16.6.1 to 18.0.10",
         "state": "open",
-        "url": "https://github.com/drpast/dantbook-master/pull/70",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/70",
         "head_branch": "dependabot/npm_and_yarn/dotenv-18.0.10",
         "head_sha": "793c319f1f6e189efcc17631d4a9a2b14dcb53e3",
         "updated_at": "2026-11-26T17:07:11Z",
         "ci": {
           "status": "success",
           "run_id": 45864936428,
-          "url": "https://github.com/drpast/dantbook-master/actions/runs/45864936428",
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864936428",
           "workflow_name": "CI"
         }
       },
@@ -191,14 +191,14 @@
         "number": 69,
         "title": "build(deps): bump @nestjs/common from 11.2.11 to 12.6.0",
         "state": "open",
-        "url": "https://github.com/drpast/dantbook-master/pull/69",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/69",
         "head_branch": "dependabot/npm_and_yarn/nestjs/common-12.6.0",
         "head_sha": "bb84d06c996701135e5590b97401cc5dc43b397b",
         "updated_at": "2026-11-26T17:07:04Z",
         "ci": {
           "status": "failure",
           "run_id": 45864924001,
-          "url": "https://github.com/drpast/dantbook-master/actions/runs/45864924001",
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864924001",
           "workflow_name": "CI"
         }
       },
@@ -206,14 +206,14 @@
         "number": 68,
         "title": "build(deps): bump actions/checkout from 4 to 7",
         "state": "open",
-        "url": "https://github.com/drpast/dantbook-master/pull/68",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/68",
         "head_branch": "dependabot/github_actions/actions/checkout-7",
         "head_sha": "67110e54ea60c45bf2198ffd62cb08affe1a6689",
         "updated_at": "2026-11-26T17:06:56Z",
         "ci": {
           "status": "success",
           "run_id": 45864897435,
-          "url": "https://github.com/drpast/dantbook-master/actions/runs/45864897435",
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864897435",
           "workflow_name": "CI"
         }
       },
@@ -221,14 +221,14 @@
         "number": 67,
         "title": "build(deps): bump actions/setup-node from 4 to 7",
         "state": "open",
-        "url": "https://github.com/drpast/dantbook-master/pull/67",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/67",
         "head_branch": "dependabot/github_actions/actions/setup-node-7",
         "head_sha": "675f467c2ab5f4c6ca69e9b21015a9e56c117398",
         "updated_at": "2026-11-26T17:06:53Z",
         "ci": {
           "status": "success",
           "run_id": 45864893132,
-          "url": "https://github.com/drpast/dantbook-master/actions/runs/45864893132",
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864893132",
           "workflow_name": "CI"
         }
       }
@@ -238,8 +238,8 @@
     "pull_request_state": "open",
     "ci_status": "failure",
     "workflow_run_id": 45875977629,
-    "workflow_run_url": "https://github.com/drpast/dantbook-master/actions/runs/45875977629",
-    "pr_url": "https://github.com/drpast/dantbook-master/pull/73",
+    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45875977629",
+    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/73",
     "blocker": "CI failing for PR #73, PR #72, PR #71, PR #69; inspect linked run(s)."
   },
   "dashboard_connection": {
@@ -248,7 +248,7 @@
     "public_data_only": true
   },
   "source_repository": {
-    "repository": "drpast/dantbook-master",
+    "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
     "verified_at": "29 November 2026, 02:22 PM IST"

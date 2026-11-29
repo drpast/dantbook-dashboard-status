@@ -4,7 +4,7 @@ import json, os, re, sys, urllib.request, urllib.parse
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-OWNER, REPO = "drpast", "dantbook-master"
+OWNER, REPO = "sumayanadental", "dantbook-master"
 TOKEN = os.environ["DANTBOOK_REPO_READ_TOKEN"]
 SYNC_NOW = datetime.now(timezone.utc).replace(microsecond=0)
 SYNC_ISO = SYNC_NOW.isoformat().replace("+00:00", "Z")

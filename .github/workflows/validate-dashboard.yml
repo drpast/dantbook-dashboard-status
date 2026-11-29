@@ -49,3 +49,19 @@ jobs:
               assert live_status == step["status"], f"{step_id}: status {live_status} differs from manifest {step['status']}"
           print("JSON valid; progress, modules, milestones and non-PR checkpoint statuses match manifest.")
           PY
+      - name: Validate active repository references
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          active = [
+              "CURRENT_TASK.md",
+              "GITHUB_SYNC_SETUP.md",
+              "README.md",
+              "SYNC_PROTOCOL.md",
+              "status.json",
+              "scripts/sync_dantbook_github.py",
+          ]
+          stale = [p for p in active if "drpast" in Path(p).read_text(encoding="utf-8")]
+          assert not stale, "stale owner reference in " + ", ".join(stale)
+          print("Active repository references use sumayanadental.")
+          PY

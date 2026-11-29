@@ -3771,3 +3771,7 @@
 ## 2026-11-29 - Manifest historical wording
 - Relabeled the earlier 5-open-blocker sentence as historical; the current reconciliation remains 0 open, 7 verified and 5 waived.
 - No checkpoint status or progress percentage changed.
+## 2026-11-29 - Repository owner migration
+- Updated active dashboard, sync and sidebar-facing repository references from drpast to sumayanadental after GitHub transferred both repositories.
+- Historical evidence entries and dated commit subjects under the old owner are preserved as historical records; GitHub redirects those links.
+- No checkpoint status or progress percentage changed: 31-37 remain blocked, 38 remains completed for documentation handover only, 39 remains pending, and overall remains 73%.

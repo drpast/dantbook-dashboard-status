@@ -1,9 +1,9 @@
 # GitHub-native Progress Dashboard synchronization
 
-This public repository syncs public-safe project metadata from private `drpast/dantbook-master`. It does not copy source code or modify the DantBook product repository.
+This public repository syncs public-safe project metadata from private `sumayanadental/dantbook-master`. It does not copy source code or modify the DantBook product repository.
 
 ## One-time setup
-1. Create a fine-grained PAT (or GitHub App token) restricted to the private `drpast/dantbook-master` repository.
+1. Create a fine-grained PAT (or GitHub App token) restricted to the private `sumayanadental/dantbook-master` repository.
 2. Grant read-only permissions: Metadata, Contents, Actions, and Pull requests.
 3. In this repository, open Settings → Secrets and variables → Actions → New repository secret.
 4. Name it `DANTBOOK_REPO_READ_TOKEN` and paste the token.

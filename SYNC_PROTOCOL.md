@@ -21,7 +21,7 @@ This public repository is the canonical shared source for public-safe progress m
 - Never overwrite concurrent updates blindly.
 
 ## Automated sync
-- Polls private `drpast/dantbook-master` every 5 minutes; manual dispatch is available. Feed heartbeat is committed every 15 minutes when otherwise unchanged.
+- Polls private `sumayanadental/dantbook-master` every 5 minutes; manual dispatch is available. Feed heartbeat is committed every 15 minutes when otherwise unchanged.
 - Reads main commit, open PRs, and CI metadata from the `CI` workflow only, matched to the exact commit or PR head SHA. Notification, dispatch, and other workflow runs are never treated as CI results.
 - Applies the public progress manifest; meaningful changes are committed immediately, with a sync-health heartbeat at least every 15 minutes.
 - Validation rejects any non-PR checkpoint status that differs from the reviewed manifest, so blocked or pending gap checkpoints cannot be auto-marked complete.

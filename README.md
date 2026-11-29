@@ -10,7 +10,7 @@ This repository is the shared, public-safe progress source for the DantBook proj
 - Progress history: [CHANGELOG.md](./CHANGELOG.md)
 
 Raw status endpoint:
-https://raw.githubusercontent.com/drpast/dantbook-dashboard-status/main/status.json
+https://raw.githubusercontent.com/sumayanadental/dantbook-dashboard-status/main/status.json
 
 ## Workflow
 1. Read status, current task, changelog, and the progress manifest before starting.
