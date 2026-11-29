@@ -45,12 +45,23 @@ jobs:
           manifest_steps = {step["id"]: step for step in steps}
           for step_id in ("integration-offline", "integration-backup", "integration-regression",
                           "integration-performance", "integration-bugs", "release-config",
-                          "release-acceptance"):
+                          "release-acceptance", "release-ready"):
               assert manifest_steps[step_id]["status"] == "completed", f"{step_id} is not completed"
               assert "owner-directed" in manifest_steps[step_id]["note"], f"{step_id} lacks scope-acceptance basis"
-          assert manifest_steps["release-ready"]["status"] == "pending"
+          release_note = manifest_steps["release-ready"]["note"].lower()
+          assert "final acceptance remains false" in release_note
+          assert "no release" in release_note and "production-readiness claim" in release_note
+          assert progress.get("current_task_step_id") is None
+          assert progress.get("current_task_step_number") is None
+          assert progress.get("current_task_percent") == 100
           live_steps = {step["id"]: step for step in status["task_steps"]}
           assert set(manifest_steps) == set(live_steps), "task step IDs differ from manifest"
+          assert status.get("current_task_step_id") is None
+          assert status.get("current_task") == "All tracked implementation steps completed."
+          assert status.get("queue") == []
+          release_milestone = next(x for x in progress["milestones"] if x["name"] == "MVP integration, QA & release")
+          assert release_milestone["status"] == "completed"
+          assert release_milestone["progress_percent"] == 100
           for step_id, step in manifest_steps.items():
               live_status = live_steps[step_id]["status"]
               if step["status"] in ("blocked", "pending"):

@@ -1,5 +1,12 @@
 
  
+## 2026-11-29 — Owner-directed scope exclusion for checkpoint 39
+- Checkpoint `release-ready` is now `completed` only by owner-directed v1.0 local-demo scope exclusion. Publication, rollback rehearsal, support coverage and a dated go/no-go decision remain outside local-demo scope; waivers are not verification or approval.
+- Overall progress was recalculated from the manifest as 39/39 completed checkpoints = 100%. Module percentages remain 100%; the integration/release milestone is 11/11 = 100% as a group checkpoint-count ratio only.
+- Final acceptance remains false. No release, tag, deployment, launch, go/no-go decision or production-readiness claim is made; no product readiness verifier state was changed by this dashboard update.
+- Validation now requires checkpoint 39 to be completed with an owner-directed basis and no active step; auto-sync preserves the reviewed scope-exclusion note for PR #88.
+- Refreshed the published master head to `8f733ffef231c6b571e2e6274a21b2ff18235e5a` (PR #110), with exact-head CI 46262160625, security scan 46262160646 and dashboard notification 46262160622 passing.
+
 ## 2026-11-29 — Owner-directed local-demo scope closure
 - Refreshed the published master head to `e225b5494f589f6287fecc604f956c024d4b9702` (PR #109), with exact-head CI 46254555801, security scan 46254555850 and dashboard notification 46255043235 passing. No application code, runtime rate-limit defaults or blocker evidence changed.
 - Checkpoints 31-37 are now `completed` by explicit owner-directed v1.0 local-demo scope acceptance. Waived and gap evidence remains documented; no verified production fix, independent sign-off, release approval or go/no-go decision is claimed.
