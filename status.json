@@ -6,7 +6,7 @@
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
   "current_master": "v1.0 local-demo handover (live main b21d2c2ce16791840f4ab77c89dc602665157c8e; baseline archive v0.1.2)",
-  "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Draft checklist, matrix and readiness contract are present. The blocker register reports 0 open, 7 verified and 5 owner-waived items; the waivers are scope exclusions, not a go/no-go decision. No published checklist, release tag, deployment, tested rollback, support coverage or dated go/no-go decision exists. Latest main is b21d2c2ce16791840f4ab77c89dc602665157c8e; current CI run 46243860231 and security scan 46243860188 did not start because of GitHub account billing/spending limits. Local gates pass. Releases: 0; tags: 0; deployments: 0. Overall remains 73%. | Open PRs: #73 CI failure; #74 CI success; #72 CI failure; #71 CI failure; #70 CI success; #69 CI failure; #68 CI success; #67 CI success; main CI failure",
+  "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Draft checklist, matrix and readiness contract are present. The blocker register reports 0 open, 7 verified and 5 owner-waived items; the waivers are scope exclusions, not a go/no-go decision. No published checklist, release tag, deployment, tested rollback, support coverage or dated go/no-go decision exists. Latest main is b21d2c2ce16791840f4ab77c89dc602665157c8e; current CI run 46243860231 and security scan 46243860188 did not start because of GitHub account billing/spending limits. Local gates pass. Releases: 0; tags: 0; deployments: 0. Overall remains 73%. | Open PRs: #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI failure",
   "modules": [
     {
       "name": "Engineering foundation",
@@ -113,6 +113,51 @@
     "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46243860231",
     "open_pull_requests": [
       {
+        "number": 107,
+        "title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
+        "state": "open",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/107",
+        "head_branch": "dependabot/npm_and_yarn/nestjs/core-12.6.2",
+        "head_sha": "17218c02b4d6ede05c0272d7dac996f408d9c148",
+        "updated_at": "2026-11-29T09:48:18Z",
+        "ci": {
+          "status": "failure",
+          "run_id": 46249195896,
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249195896",
+          "workflow_name": "CI"
+        }
+      },
+      {
+        "number": 106,
+        "title": "build(deps): bump @nestjs/common from 11.2.11 to 12.6.2",
+        "state": "open",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/106",
+        "head_branch": "dependabot/npm_and_yarn/nestjs/common-12.6.2",
+        "head_sha": "36ace4d62e28a07d559f4c512817084ab20430ab",
+        "updated_at": "2026-11-29T09:47:54Z",
+        "ci": {
+          "status": "failure",
+          "run_id": 46249162610,
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249162610",
+          "workflow_name": "CI"
+        }
+      },
+      {
+        "number": 105,
+        "title": "build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2",
+        "state": "open",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/105",
+        "head_branch": "dependabot/npm_and_yarn/nestjs/platform-express-12.6.2",
+        "head_sha": "4b162e5563ff88b4577f6bf3fd47cea0d2e6d8ab",
+        "updated_at": "2026-11-29T09:47:43Z",
+        "ci": {
+          "status": "failure",
+          "run_id": 46249147717,
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249147717",
+          "workflow_name": "CI"
+        }
+      },
+      {
         "number": 73,
         "title": "build(deps-dev): bump prisma from 6.19.3 to 7.10.1",
         "state": "open",
@@ -143,36 +188,6 @@
         }
       },
       {
-        "number": 72,
-        "title": "build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.0",
-        "state": "open",
-        "url": "https://github.com/sumayanadental/dantbook-master/pull/72",
-        "head_branch": "dependabot/npm_and_yarn/nestjs/platform-express-12.6.0",
-        "head_sha": "595fb3fa03e888b272ff55ebf17c2b7a78d12fb9",
-        "updated_at": "2026-11-26T17:07:31Z",
-        "ci": {
-          "status": "failure",
-          "run_id": 45864991856,
-          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864991856",
-          "workflow_name": "CI"
-        }
-      },
-      {
-        "number": 71,
-        "title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.0",
-        "state": "open",
-        "url": "https://github.com/sumayanadental/dantbook-master/pull/71",
-        "head_branch": "dependabot/npm_and_yarn/nestjs/core-12.6.0",
-        "head_sha": "99c4ab209e59c652877df7a415e9282238424493",
-        "updated_at": "2026-11-26T17:07:20Z",
-        "ci": {
-          "status": "failure",
-          "run_id": 45864958781,
-          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864958781",
-          "workflow_name": "CI"
-        }
-      },
-      {
         "number": 70,
         "title": "build(deps): bump dotenv from 16.6.1 to 18.0.10",
         "state": "open",
@@ -184,21 +199,6 @@
           "status": "success",
           "run_id": 45864936428,
           "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864936428",
-          "workflow_name": "CI"
-        }
-      },
-      {
-        "number": 69,
-        "title": "build(deps): bump @nestjs/common from 11.2.11 to 12.6.0",
-        "state": "open",
-        "url": "https://github.com/sumayanadental/dantbook-master/pull/69",
-        "head_branch": "dependabot/npm_and_yarn/nestjs/common-12.6.0",
-        "head_sha": "bb84d06c996701135e5590b97401cc5dc43b397b",
-        "updated_at": "2026-11-26T17:07:04Z",
-        "ci": {
-          "status": "failure",
-          "run_id": 45864924001,
-          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864924001",
           "workflow_name": "CI"
         }
       },
@@ -233,14 +233,14 @@
         }
       }
     ],
-    "open_pull_request": 73,
-    "pull_request_title": "build(deps-dev): bump prisma from 6.19.3 to 7.10.1",
+    "open_pull_request": 107,
+    "pull_request_title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
     "pull_request_state": "open",
     "ci_status": "failure",
-    "workflow_run_id": 45875977629,
-    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45875977629",
-    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/73",
-    "blocker": "CI failing for PR #73, PR #72, PR #71, PR #69; inspect linked run(s)."
+    "workflow_run_id": 46249195896,
+    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249195896",
+    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/107",
+    "blocker": "CI failing for PR #107, PR #106, PR #105, PR #73; inspect linked run(s)."
   },
   "dashboard_connection": {
     "source": "GitHub raw status.json",
@@ -251,7 +251,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "29 November 2026, 02:22 PM IST"
+    "verified_at": "29 November 2026, 03:35 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -620,8 +620,8 @@
       "note": "Checkpoint 39/39 remains pending. Draft checklist, matrix and readiness contract are present. The blocker register reports 0 open, 7 verified and 5 owner-waived items; the waivers are scope exclusions, not a go/no-go decision. No published checklist, release tag, deployment, tested rollback, support coverage or dated go/no-go decision exists. Latest main is b21d2c2ce16791840f4ab77c89dc602665157c8e; current CI run 46243860231 and security scan 46243860188 did not start because of GitHub account billing/spending limits. Local gates pass. Releases: 0; tags: 0; deployments: 0. Overall remains 73%."
     }
   ],
-  "sync_generated_at": "2026-11-29T08:52:15Z",
-  "last_sync_success": "2026-11-29T08:52:15Z",
+  "sync_generated_at": "2026-11-29T10:05:03Z",
+  "last_sync_success": "2026-11-29T10:05:03Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
