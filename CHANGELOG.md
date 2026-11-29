@@ -1,5 +1,10 @@
 
  
+## 2026-11-29 — Owner-directed local-demo scope closure
+- Checkpoints 31-37 are now `completed` by explicit owner-directed v1.0 local-demo scope acceptance. Waived and gap evidence remains documented; no verified production fix, independent sign-off, release approval or go/no-go decision is claimed.
+- Overall progress was recalculated from the manifest as 38/39 completed checkpoints = 97%. Module and milestone percentages now use completed-checkpoint group ratios; the integration/release milestone is 10/11 = 91%. Checkpoint 39 remains `pending`.
+- Auto-sync now preserves reviewed scope-acceptance notes for merged-PR checkpoints instead of replacing them with a bare merged-PR label. Validation requires the 31-37 completion basis and the recalculated overall percentage.
+
 ## 27 Nov 2026 — Checkpoint 38 owner acceptance
 - Master PR #93 published v1.0 user/admin documentation, operator runbook, support pack and release notes with a checksummed evidence manifest and owner-accepted handover contract for build `a809743c`.
 - PR #93 merged as `1d26fc3`; PR CI 46041739711 and security scan 46041739663 passed on head `e3154a7`, and post-merge main CI 46042774625 and security scan 46042774602 passed on the exact merged SHA.
