@@ -4,7 +4,7 @@
   "overall_progress_percent": 100,
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
-  "current_master": "v1.0 local-demo handover (live main 8f733ffef231c6b571e2e6274a21b2ff18235e5a; baseline archive v0.1.2)",
+  "current_master": "v1.0 local-demo handover (live main 919389971413d1c7b84551ca50657c70595a0adf; baseline archive v0.1.2)",
   "modules": [
     {
       "name": "Engineering foundation",

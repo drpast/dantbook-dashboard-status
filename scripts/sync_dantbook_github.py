@@ -12,6 +12,11 @@ TODAY = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%Y-%m-%d")
 STAMP = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%d %B %Y, %I:%M %p IST")
 API = "https://api.github.com"
 CI_WORKFLOW_NAME = "CI"
+TERMINAL_REVIEWED_STATUSES = ("completed", "blocked", "pending")
+
+def refresh_from_github(manifest_status):
+    """Evidence-reviewed terminal states must never be re-derived from live PRs."""
+    return manifest_status not in TERMINAL_REVIEWED_STATUSES
 
 def api(path):
     req = urllib.request.Request(API + path, headers={
@@ -61,6 +66,8 @@ if "--self-test" in sys.argv[1:]:
     assert summarize(sample, "older")["run_id"] == 41, summarize(sample, "older")
     assert summarize(sample, "missing")["status"] == "not-found"
     assert all(x["workflow_name"] == CI_WORKFLOW_NAME for x in (current, summarize(sample, "older")))
+    assert not any(refresh_from_github(s) for s in TERMINAL_REVIEWED_STATUSES)
+    assert refresh_from_github("in-progress") and refresh_from_github("review") and refresh_from_github(None)
     print("CI run selection self-test passed")
     raise SystemExit(0)
 
@@ -148,12 +155,15 @@ status["task_steps_total"] = progress.get("task_steps_total", len(progress.get("
 status["current_task_files"] = progress.get("current_task_files", [])
 status["current_task_percent"] = progress.get("current_task_percent", 0)
 status["current_task_files_title"] = progress.get("current_task_files_title", "Current task activity")
-# PR-backed steps are refreshed from live GitHub state on every poll, except
-# evidence-reviewed gap steps: a merged PR must not auto-complete a checkpoint
-# that the reviewed manifest still marks blocked or pending.
+# PR-backed steps are refreshed from live GitHub state only while the reviewed
+# manifest still treats them as open. Evidence-reviewed terminal states
+# (completed, blocked, pending) are never re-derived from live PR activity: an
+# aged-out historical PR must not demote a completed checkpoint.
 open_pr_by_number = {p["number"]: p for p in pr_data}
+manifest_steps = {step["id"]: step for step in progress.get("task_steps", [])}
 for step in status["task_steps"]:
-    if step.get("status") in ("blocked", "pending"):
+    reviewed_status = manifest_steps.get(step.get("id"), {}).get("status")
+    if not refresh_from_github(reviewed_status):
         continue
     pr_number = step.get("pr")
     if not pr_number:
@@ -182,7 +192,7 @@ for step in status["task_steps"]:
 # Once both browser-acceptance PR checks pass, review/merge becomes the active next step.
 acceptance_steps = [x for x in status["task_steps"] if x.get("pr") in (3, 4)]
 merge_step = next((x for x in status["task_steps"] if x["id"] == "pr-review-merge"), None)
-if len(acceptance_steps) == 2 and merge_step:
+if len(acceptance_steps) == 2 and merge_step and refresh_from_github(manifest_steps.get("pr-review-merge", {}).get("status")):
     states = [x["status"] for x in acceptance_steps]
     if all(x == "completed" for x in states):
         merge_step["status"] = "completed"

@@ -64,12 +64,12 @@ jobs:
           assert release_milestone["progress_percent"] == 100
           for step_id, step in manifest_steps.items():
               live_status = live_steps[step_id]["status"]
-              if step["status"] in ("blocked", "pending"):
-                  assert live_status == step["status"], f"{step_id}: reviewed gap status {live_status} differs from manifest {step['status']}"
+              if step["status"] in ("completed", "blocked", "pending"):
+                  assert live_status == step["status"], f"{step_id}: reviewed terminal status {live_status} differs from manifest {step['status']}"
               if step.get("pr"):
                   continue
               assert live_status == step["status"], f"{step_id}: status {live_status} differs from manifest {step['status']}"
-          print("JSON valid; progress, modules, milestones and non-PR checkpoint statuses match manifest.")
+          print("JSON valid; progress, modules, milestones and reviewed terminal checkpoint statuses match manifest.")
           PY
       - name: Validate active repository references
         run: |
