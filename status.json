@@ -6,7 +6,7 @@
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
   "current_master": "v1.0 local-demo handover (live main e225b5494f589f6287fecc604f956c024d4b9702; baseline archive v0.1.2)",
-  "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Owner-directed scope closure completed checkpoints 31-38 for the v1.0 local-demo handover; checkpoint 39 still requires published checklist, support coverage and a dated go/no-go decision. Blocker register: 0 open, 7 verified and 5 waived; waivers are not verification or approval. No release, tag, deployment, tested rollback or go/no-go decision exists. Overall is 97%. | Open PRs: #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
+  "current_focus": "Step 39/39: Release readiness and launch checklist — Checkpoint 39/39 remains pending. Owner-directed scope closure completed checkpoints 31-38 for the v1.0 local-demo handover; checkpoint 39 still requires published checklist, support coverage and a dated go/no-go decision. Blocker register: 0 open, 7 verified and 5 waived; waivers are not verification or approval. No release, tag, deployment, tested rollback or go/no-go decision exists. Overall is 97%. | Open PRs: #110 CI in_progress; #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
   "modules": [
     {
       "name": "Engineering foundation",
@@ -112,6 +112,21 @@
     "main_workflow_run_id": 46254555801,
     "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46254555801",
     "open_pull_requests": [
+      {
+        "number": 110,
+        "title": "docs: close checkpoint 39 as local-demo scope exclusion",
+        "state": "open",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/110",
+        "head_branch": "docs/checkpoint-39-scope-exclusion-2026-11-29",
+        "head_sha": "678a9ed78d55509cc68fb1a5267257c6bef2328f",
+        "updated_at": "2026-11-29T12:19:04Z",
+        "ci": {
+          "status": "in_progress",
+          "run_id": 46261616693,
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46261616693",
+          "workflow_name": "CI"
+        }
+      },
       {
         "number": 107,
         "title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
@@ -233,13 +248,13 @@
         }
       }
     ],
-    "open_pull_request": 107,
-    "pull_request_title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
+    "open_pull_request": 110,
+    "pull_request_title": "docs: close checkpoint 39 as local-demo scope exclusion",
     "pull_request_state": "open",
-    "ci_status": "failure",
-    "workflow_run_id": 46249195896,
-    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249195896",
-    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/107",
+    "ci_status": "in_progress",
+    "workflow_run_id": 46261616693,
+    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46261616693",
+    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/110",
     "blocker": "CI failing for PR #107, PR #106, PR #105, PR #73; inspect linked run(s)."
   },
   "dashboard_connection": {
@@ -251,7 +266,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "29 November 2026, 05:42 PM IST"
+    "verified_at": "29 November 2026, 05:49 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -620,8 +635,8 @@
       "note": "Checkpoint 39/39 remains pending. Owner-directed scope closure completed checkpoints 31-38 for the v1.0 local-demo handover; checkpoint 39 still requires published checklist, support coverage and a dated go/no-go decision. Blocker register: 0 open, 7 verified and 5 waived; waivers are not verification or approval. No release, tag, deployment, tested rollback or go/no-go decision exists. Overall is 97%."
     }
   ],
-  "sync_generated_at": "2026-11-29T12:12:30Z",
-  "last_sync_success": "2026-11-29T12:12:30Z",
+  "sync_generated_at": "2026-11-29T12:19:10Z",
+  "last_sync_success": "2026-11-29T12:19:10Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
