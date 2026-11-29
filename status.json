@@ -6,7 +6,7 @@
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
   "current_master": "v1.0 local-demo handover (live main 8f733ffef231c6b571e2e6274a21b2ff18235e5a; baseline archive v0.1.2)",
-  "current_focus": "All tracked steps completed | Open PRs: #111 CI success; #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
+  "current_focus": "Step 4/39: Patient workflow browser acceptance tests — PR #3 not currently open | Open PRs: #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI in_progress",
   "modules": [
     {
       "name": "Engineering foundation",
@@ -105,28 +105,13 @@
   ],
   "latest_verified_snapshot": {
     "checked_on": "2026-11-29",
-    "main_commit": "8f733ffef231c6b571e2e6274a21b2ff18235e5a",
-    "main_commit_url": "https://github.com/sumayanadental/dantbook-master/commit/8f733ffef231c6b571e2e6274a21b2ff18235e5a",
-    "main_commit_message": "docs: close checkpoint 39 as local-demo scope exclusion (#110)",
-    "main_ci_status": "success",
-    "main_workflow_run_id": 46262160625,
-    "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46262160625",
+    "main_commit": "919389971413d1c7b84551ca50657c70595a0adf",
+    "main_commit_url": "https://github.com/sumayanadental/dantbook-master/commit/919389971413d1c7b84551ca50657c70595a0adf",
+    "main_commit_message": "docs: add blank evidence templates for future decisions (#111)",
+    "main_ci_status": "in_progress",
+    "main_workflow_run_id": 46264673821,
+    "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46264673821",
     "open_pull_requests": [
-      {
-        "number": 111,
-        "title": "docs: add blank evidence templates for future decisions",
-        "state": "open",
-        "url": "https://github.com/sumayanadental/dantbook-master/pull/111",
-        "head_branch": "docs/release-evidence-drafts-2026-11-29",
-        "head_sha": "5dfa4cb4a68e017d1eeb87cba8fd3fc3c4b88a09",
-        "updated_at": "2026-11-29T12:46:49Z",
-        "ci": {
-          "status": "success",
-          "run_id": 46264037010,
-          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46264037010",
-          "workflow_name": "CI"
-        }
-      },
       {
         "number": 107,
         "title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
@@ -248,13 +233,13 @@
         }
       }
     ],
-    "open_pull_request": 111,
-    "pull_request_title": "docs: add blank evidence templates for future decisions",
+    "open_pull_request": 107,
+    "pull_request_title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
     "pull_request_state": "open",
-    "ci_status": "success",
-    "workflow_run_id": 46264037010,
-    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46264037010",
-    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/111",
+    "ci_status": "failure",
+    "workflow_run_id": 46249195896,
+    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249195896",
+    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/107",
     "blocker": "CI failing for PR #107, PR #106, PR #105, PR #73; inspect linked run(s)."
   },
   "dashboard_connection": {
@@ -299,9 +284,9 @@
     {
       "id": "patient-browser",
       "title": "Patient workflow browser acceptance tests",
-      "status": "completed",
+      "status": "pending",
       "group": "Engineering Foundation",
-      "note": "PR #3 merged; latest PR-head CI passed (run 44929846484).",
+      "note": "PR #3 not currently open",
       "pr": 3,
       "ci": "success"
     },
@@ -618,11 +603,48 @@
     }
   ],
   "task_steps_title": "Detailed implementation checkpoints",
-  "current_task_step_id": null,
-  "current_task_step_number": null,
+  "current_task_step_id": "patient-browser",
+  "current_task_step_number": 4,
   "task_steps_total": 39,
-  "queue": [],
-  "current_task": "All tracked implementation steps completed.",
+  "queue": [
+    "Patient workflow browser acceptance tests",
+    "Medical History alert and correction browser tests",
+    "Review and merge acceptance PRs #3 and #4",
+    "Medical History data model and migration acceptance",
+    "Medical History API endpoints and validation",
+    "Medical History forms and patient-record UI",
+    "Allergy, medication and condition alerts",
+    "History corrections, audit trail and safety checks",
+    "Integrate Medical History into patient workflow",
+    "Medical History module acceptance and regression tests",
+    "Finance data model and billing rules",
+    "Treatment billing and invoice workflow UI",
+    "Payment recording, balances and adjustments",
+    "Finance summaries and reports",
+    "Finance permissions, calculations and acceptance tests",
+    "Dental Lab case data model and setup",
+    "Create and submit laboratory cases",
+    "Case status, expected delivery and tracking",
+    "Laboratory expense recording and linkage",
+    "Dental Lab workflow and acceptance tests",
+    "Recall and follow-up scheduling rules",
+    "Recall lists, due patients and workflow UI",
+    "Follow-up message templates and delivery options",
+    "Automated reminders, retry and opt-out handling",
+    "Recall/follow-up acceptance and scheduling tests",
+    "Integrated patient registration and appointment workflow",
+    "Role permissions and access-boundary verification",
+    "Offline mode, sync and conflict scenarios",
+    "Backup, restore and security checks",
+    "Cross-module end-to-end regression testing",
+    "Performance, accessibility and usability checks",
+    "Resolve blockers and verify fixes",
+    "Production configuration and deployment preparation",
+    "Final MVP acceptance against scope",
+    "User/admin documentation and handover",
+    "Release readiness and launch checklist"
+  ],
+  "current_task": "Step 4/39: Patient workflow browser acceptance tests",
   "current_task_percent": 100,
   "current_task_files_title": "Current task activity",
   "current_task_files": [
@@ -633,8 +655,8 @@
       "note": "Checkpoint 39/39 completed by owner-directed v1.0 local-demo scope exclusion on 2026-11-29. Publication, rollback rehearsal, support coverage and a dated go/no-go decision remain outside v1.0 local-demo scope; waivers are scope exclusions, not verification or approval. Blocker register: 0 open, 7 verified and 5 waived. Overall is 100%, but final acceptance remains false: no release, tag, deployment, launch approval, go/no-go decision or production-readiness claim exists."
     }
   ],
-  "sync_generated_at": "2026-11-29T12:54:12Z",
-  "last_sync_success": "2026-11-29T12:54:12Z",
+  "sync_generated_at": "2026-11-29T12:54:35Z",
+  "last_sync_success": "2026-11-29T12:54:35Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
