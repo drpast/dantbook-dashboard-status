@@ -1,6 +1,6 @@
 # DantBook — Current Shared Task
 
-**Last checked:** Sunday, 29 November 2026, 09:16 AM IST  
+**Last checked:** 29 November 2026, 09:21 AM IST  
 **Baseline archive:** `v0.1.2 Medical History UI` (preserved in ChatGPT Library)  
 **Current source:** `drpast/dantbook-master`, branch `main`  
 **Latest main commit:** [6e27008](https://github.com/drpast/dantbook-master/commit/6e270081bf3bcce917672f757ff7d5ab8b2b6fd4) — fix: record owner acceptance and close accepted blockers (#102)  
@@ -44,3 +44,17 @@ Status: **Pending / blocked**. Five release blockers remain. Checkpoints 31–37
 **Overall progress remains 73%.** The percentage was not recalculated from commit or PR counts. The milestone/module percentage inconsistency remains unresolved pending a separate evidence review.
 
 No DantBook repository files were changed.
+
+<!-- AUTO-SYNC START -->
+## Automatically verified GitHub snapshot
+
+**Checked:** 29 November 2026, 09:21 AM IST
+
+- Open PRs: [#73 — build(deps-dev): bump prisma from 6.19.3 to 7.10.1](https://github.com/drpast/dantbook-master/pull/73) (open; CI **failure**); [#74 — build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15](https://github.com/drpast/dantbook-master/pull/74) (open; CI **success**); [#72 — build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.0](https://github.com/drpast/dantbook-master/pull/72) (open; CI **failure**); [#71 — build(deps): bump @nestjs/core from 11.2.11 to 12.6.0](https://github.com/drpast/dantbook-master/pull/71) (open; CI **failure**); [#70 — build(deps): bump dotenv from 16.6.1 to 18.0.10](https://github.com/drpast/dantbook-master/pull/70) (open; CI **success**); [#69 — build(deps): bump @nestjs/common from 11.2.11 to 12.6.0](https://github.com/drpast/dantbook-master/pull/69) (open; CI **failure**); [#68 — build(deps): bump actions/checkout from 4 to 7](https://github.com/drpast/dantbook-master/pull/68) (open; CI **success**); [#67 — build(deps): bump actions/setup-node from 4 to 7](https://github.com/drpast/dantbook-master/pull/67) (open; CI **success**)
+- Main CI: **failure** ([run](https://github.com/drpast/dantbook-master/actions/runs/46168438948))
+- Main commit: [6e27008](https://github.com/drpast/dantbook-master/commit/6e270081bf3bcce917672f757ff7d5ab8b2b6fd4) — fix: record owner acceptance and close accepted blockers (#102)
+- Progress manifest reviewed: **2026-11-29**; overall **73%**.
+- PR work is not treated as merged or complete; progress is changed only from evidence-reviewed manifest.
+
+Progress is read from progress-manifest.json and is updated only after evidence review.
+<!-- AUTO-SYNC END -->
