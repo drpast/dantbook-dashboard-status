@@ -251,7 +251,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "02 December 2026, 07:31 AM IST"
+    "verified_at": "02 December 2026, 09:51 AM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -618,8 +618,8 @@
       "note": "Checkpoint 39/39 completed by owner-directed v1.0 local-demo scope exclusion on 2026-11-29. Publication, rollback rehearsal, support coverage and final acceptance remain outside v1.0 local-demo scope; waivers are scope exclusions, not verification or approval. The owner supplied a `go` decision on 2026-11-29 and the local-demo prerelease tag `v1.0.0-local-demo` was created after that decision; neither supplies owner test evidence, independent sign-off, support coverage, rollback rehearsal, launch approval or final acceptance. Blocker register: 0 open, 7 verified and 5 waived. Overall is 100%, but final acceptance remains false: no release approval, deployment, launch approval, production go/no-go decision or production-readiness claim exists."
     }
   ],
-  "sync_generated_at": "2026-12-02T02:01:46Z",
-  "last_sync_success": "2026-12-02T02:01:46Z",
+  "sync_generated_at": "2026-12-02T04:21:09Z",
+  "last_sync_success": "2026-12-02T04:21:09Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
