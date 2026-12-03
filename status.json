@@ -6,7 +6,7 @@
   "target_mvp_date": "2026-12-20",
   "target_is_ambitious": true,
   "current_master": "v1.0 local-demo handover (live main 045fa745de95dcbdc2e5ef6ba889c1f504ad0c3e; local-demo prerelease tag v1.0.0-local-demo; baseline archive v0.1.2)",
-  "current_focus": "All tracked steps completed | Open PRs: #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; #67 CI success; main CI success",
+  "current_focus": "All tracked steps completed | Open PRs: #114 CI failure; #107 CI failure; #106 CI failure; #105 CI failure; #73 CI failure; #74 CI success; #70 CI success; #68 CI success; main CI success",
   "modules": [
     {
       "name": "Engineering foundation",
@@ -113,6 +113,21 @@
     "main_workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46285573804",
     "open_pull_requests": [
       {
+        "number": 114,
+        "title": "build(deps): bump actions/setup-node from 4 to 6",
+        "state": "open",
+        "url": "https://github.com/sumayanadental/dantbook-master/pull/114",
+        "head_branch": "dependabot/github_actions/actions/setup-node-6",
+        "head_sha": "1093269c7ac921e0428cac51e256ddf0495ec241",
+        "updated_at": "2026-12-03T08:25:38Z",
+        "ci": {
+          "status": "failure",
+          "run_id": 47066412742,
+          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/47066412742",
+          "workflow_name": "CI"
+        }
+      },
+      {
         "number": 107,
         "title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
         "state": "open",
@@ -216,31 +231,16 @@
           "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864897435",
           "workflow_name": "CI"
         }
-      },
-      {
-        "number": 67,
-        "title": "build(deps): bump actions/setup-node from 4 to 7",
-        "state": "open",
-        "url": "https://github.com/sumayanadental/dantbook-master/pull/67",
-        "head_branch": "dependabot/github_actions/actions/setup-node-7",
-        "head_sha": "675f467c2ab5f4c6ca69e9b21015a9e56c117398",
-        "updated_at": "2026-11-26T17:06:53Z",
-        "ci": {
-          "status": "success",
-          "run_id": 45864893132,
-          "url": "https://github.com/sumayanadental/dantbook-master/actions/runs/45864893132",
-          "workflow_name": "CI"
-        }
       }
     ],
-    "open_pull_request": 107,
-    "pull_request_title": "build(deps): bump @nestjs/core from 11.2.11 to 12.6.2",
+    "open_pull_request": 114,
+    "pull_request_title": "build(deps): bump actions/setup-node from 4 to 6",
     "pull_request_state": "open",
     "ci_status": "failure",
-    "workflow_run_id": 46249195896,
-    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/46249195896",
-    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/107",
-    "blocker": "CI failing for PR #107, PR #106, PR #105, PR #73; inspect linked run(s)."
+    "workflow_run_id": 47066412742,
+    "workflow_run_url": "https://github.com/sumayanadental/dantbook-master/actions/runs/47066412742",
+    "pr_url": "https://github.com/sumayanadental/dantbook-master/pull/114",
+    "blocker": "CI failing for PR #114, PR #107, PR #106, PR #105, PR #73; inspect linked run(s)."
   },
   "dashboard_connection": {
     "source": "GitHub raw status.json",
@@ -251,7 +251,7 @@
     "repository": "sumayanadental/dantbook-master",
     "visibility": "private",
     "default_branch": "main",
-    "verified_at": "03 December 2026, 12:06 PM IST"
+    "verified_at": "03 December 2026, 01:56 PM IST"
   },
   "progress_tracking": {
     "source": "progress-manifest.json",
@@ -618,8 +618,8 @@
       "note": "Checkpoint 39/39 completed by owner-directed v1.0 local-demo scope exclusion on 2026-11-29. Publication, rollback rehearsal, support coverage and final acceptance remain outside v1.0 local-demo scope; waivers are scope exclusions, not verification or approval. The owner supplied a `go` decision on 2026-11-29 and the local-demo prerelease tag `v1.0.0-local-demo` was created after that decision; neither supplies owner test evidence, independent sign-off, support coverage, rollback rehearsal, launch approval or final acceptance. Blocker register: 0 open, 7 verified and 5 waived. Overall is 100%, but final acceptance remains false: no release approval, deployment, launch approval, production go/no-go decision or production-readiness claim exists."
     }
   ],
-  "sync_generated_at": "2026-12-03T06:36:02Z",
-  "last_sync_success": "2026-12-03T06:36:02Z",
+  "sync_generated_at": "2026-12-03T08:26:54Z",
+  "last_sync_success": "2026-12-03T08:26:54Z",
   "sync_status": "healthy",
   "sync_poll_minutes": 5,
   "reviewed_on": "2026-11-29"
