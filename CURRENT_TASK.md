@@ -1,6 +1,6 @@
 # DantBook — Current Shared Task
 
-**Last checked:** 04 December 2026, 05:15 PM IST  
+**Last checked:** 04 December 2026, 06:23 PM IST  
 **Baseline archive:** `v0.1.2 Medical History UI` (preserved in ChatGPT Library)  
 **Current source:** `sumayanadental/dantbook-master`, branch `main`<br>
 **Latest main commit:** [045fa74](https://github.com/sumayanadental/dantbook-master/commit/045fa745de95dcbdc2e5ef6ba889c1f504ad0c3e) — docs: record local demo verification commands and outputs (#113)<br>
@@ -47,7 +47,7 @@ The auto-sync now preserves evidence-reviewed terminal checkpoints (`completed`,
 <!-- AUTO-SYNC START -->
 ## Automatically verified GitHub snapshot
 
-**Checked:** 04 December 2026, 05:15 PM IST
+**Checked:** 04 December 2026, 06:23 PM IST
 
 - Open PRs: [#114 — build(deps): bump actions/setup-node from 4 to 6](https://github.com/sumayanadental/dantbook-master/pull/114) (open; CI **failure**); [#107 — build(deps): bump @nestjs/core from 11.2.11 to 12.6.2](https://github.com/sumayanadental/dantbook-master/pull/107) (open; CI **failure**); [#106 — build(deps): bump @nestjs/common from 11.2.11 to 12.6.2](https://github.com/sumayanadental/dantbook-master/pull/106) (open; CI **failure**); [#105 — build(deps): bump @nestjs/platform-express from 11.2.11 to 12.6.2](https://github.com/sumayanadental/dantbook-master/pull/105) (open; CI **failure**); [#73 — build(deps-dev): bump prisma from 6.19.3 to 7.10.1](https://github.com/sumayanadental/dantbook-master/pull/73) (open; CI **failure**); [#74 — build(deps-dev): bump @nestjs/cli from 11.0.24 to 12.0.15](https://github.com/sumayanadental/dantbook-master/pull/74) (open; CI **success**); [#70 — build(deps): bump dotenv from 16.6.1 to 18.0.10](https://github.com/sumayanadental/dantbook-master/pull/70) (open; CI **success**); [#68 — build(deps): bump actions/checkout from 4 to 7](https://github.com/sumayanadental/dantbook-master/pull/68) (open; CI **success**)
 - Main CI: **success** ([run](https://github.com/sumayanadental/dantbook-master/actions/runs/46285573804))
